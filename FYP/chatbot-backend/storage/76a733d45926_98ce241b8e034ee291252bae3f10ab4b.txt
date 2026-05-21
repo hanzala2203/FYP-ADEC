@@ -1,0 +1,19806 @@
+[URL] https://www.w3schools.com/html/html_tables.asp
+HTML Tables
+
+ Tutorials
+ 
+
+ References
+ 
+
+ Exercises
+ 
+
+ Certificates
+ 
+
+ Menu
+ 
+
+ Search field
+ 
+
+×
+
+See More
+
+ 
+
+Sign In
+
+★
+
++1
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+
+
+My W3Schools
+
+Tutorials
+
+  
+ 
+
+References
+
+  
+ 
+
+Exercises
+
+  
+ 
+
+Certificates
+
+  
+ 
+
+Spaces
+
+Get Certified
+
+Plus
+
+Academy
+
+All our Services
+
+  
+ 
+
+Logout
+
+  
+
+  
+
+  
+
+  
+
+×
+
+Tutorials
+
+ Tutorials filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+Learn
+
+ HTML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ RWD
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bootstrap
+ 
+
+ Overview
+ 
+
+Learn
+
+ W3.CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Sass
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Colors
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Icons
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SVG
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Canvas
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Graphics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ UTF-8 and Emojis
+ 
+
+ Reference
+ 
+
+Learn
+
+ How To
+ 
+
+ Tutorial
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ JavaScript
+ 
+
+Learn
+
+ JavaScript
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ React
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ jQuery
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Vue
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Angular
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AngularJS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ JSON
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ AJAX
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AppML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ W3.JS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ Backend
+ 
+
+Learn
+
+ Python
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ MySQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PHP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Java
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C++
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C#
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ R
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Kotlin
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Rust
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Go
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Django
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PostgreSQL
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ TypeScript
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ASP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Node.js
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Raspberry Pi
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Swift
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Git
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bash
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ MongoDB
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ XML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+×
+
+References
+
+ References filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML Tags 
+Reference
+
+ CSS 
+Reference
+
+ W3.CSS 
+Reference
+
+ Bootstrap 3 
+Reference
+
+ Bootstrap 4 
+Reference
+
+ Color 
+Names
+
+ Icons 
+Reference
+
+ SVG 
+Reference
+
+ Canvas 
+Reference
+
+ Sass 
+Reference
+
+ UTF-8 Charset 
+Reference
+
+ UTF-8 Emojis 
+Reference
+
+ JavaScript
+ 
+
+ JavaScript 
+Reference
+
+ jQuery 
+Reference
+
+ Vue 
+Reference
+
+ Angular 
+Reference
+
+ JSON 
+Reference
+
+ AppML 
+Reference
+
+ W3.JS 
+Reference
+
+ Backend
+ 
+
+ Python 
+Reference
+
+ SQL 
+Reference
+
+ MySQL 
+Reference
+
+ PHP 
+Reference
+
+ Java 
+Reference
+
+ C 
+Reference
+
+ C++ 
+Reference
+
+ Django 
+Reference
+
+ ASP 
+Reference
+
+ Node.js 
+Reference
+
+ XML 
+Reference
+
+×
+
+Exercises
+
+ Excercises filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ CSS
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 3
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 4
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 5
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ React
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ jQuery
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Vue
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Angular
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ MySQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PHP
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Java
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C++
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C#
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ R
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Kotlin
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Django
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Node.js
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PostgreSQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ TypeScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Git
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bash
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Go
+ 
+
+ Exercise
+ 
+
+ MongoDB
+ 
+
+ Exercise
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+×
+
+Certificates
+
+ Filter field for certifications
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ CSS
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 3
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 4
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 5
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ React
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ jQuery
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Vue
+ 
+
+ Certificate
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ SQL
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ MySQL
+ 
+
+ Certificate
+ 
+
+ PHP
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Java
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C
+ 
+
+ Certificate
+ 
+
+ C++
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C#
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ R
+ 
+
+ Course
+ 
+
+ Django
+ 
+
+ Certificate
+ 
+
+ NodeJS
+ 
+
+ Certificate
+ 
+
+ TypeScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ XML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Cyber Security
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Accessibility
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exam
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+×
+
+All Our Services
+
+Dark mode
+
+
+
+ Services filter input
+ 
+
+×
+
+ W3Schools offers a wide range of services and products for
+ beginners and professionals,
+ 
+
+ helping millions of people everyday to learn and master new
+ skills.
+ 
+
+Free Tutorials
+
+ Enjoy our free tutorials like millions of other internet
+ users since 1999
+ 
+
+References
+
+ Explore our selection of references covering all popular
+ coding languages
+ 
+
+Create a Website
+
+ Create your own website with
+ 
+W3Schools Spaces
+
+ - no setup required
+ 
+
+Exercises
+
+Test your skills with different exercises
+
+Quizzes
+
+Test yourself with multiple choice questions
+
+Get Certified
+
+Document your knowledge
+
+Log in / Sign Up
+
+ Create a free account to track your progress
+ 
+
+Leaderboard
+
+ Earn XP and climb the ranks with different challenges
+ 
+
+Upgrade
+
+ Become a PLUS user and unlock powerful features (ad-free,
+ hosting, support,..)
+ 
+
+Where To Start
+
+ Not sure where you want to start? Follow our guided path
+ 
+
+Code Editor (Try it)
+
+ With our online code editor, you can edit code and view
+ the result in your browser
+ 
+
+Videos
+
+ Learn the basics of HTML in a fun and engaging video
+ tutorial
+ 
+
+Templates
+
+ We have created a bunch of responsive website templates
+ you can use - for free!
+ 
+
+Web Hosting
+
+ Host your own website, and share it to the world with
+ 
+W3Schools Spaces
+
+Create a Server
+
+ Create your own server using Python, PHP, React.js,
+ Node.js, Java, C#, etc.
+ 
+
+How To's
+
+ Large collection of code snippets for HTML, CSS and
+ JavaScript
+ 
+
+CSS Framework
+
+ Build fast and responsive sites using our free
+ 
+W3.CSS
+
+ framework
+ 
+
+Browser Statistics
+
+Read long term trends of browser usage
+
+Typing Speed
+
+Test your typing speed
+
+Color Picker
+
+ Use our color picker to find different RGB, HEX and HSL
+ colors.
+ 
+
+Code Game
+
+ W3Schools Coding Game! Help the lynx collect pine cones
+ 
+
+Newsletter
+
+ Join our newsletter and get access to exclusive content
+ every month
+ 
+
+Emojis Reference
+
+Check out our refererence page with all the emojis supported in HTML
+ 
+😊
+
+UTF-8 Reference
+
+Check out our full UTF-8 Character reference
+
+Community
+
+ Chat, Learn and Connect with Us on Discord
+ 
+
+For Teachers
+
+ Contact us about W3Schools Academy for educational
+ institutions
+ 
+
+For Businesses
+
+ Contact us about W3Schools Academy for your organization
+ 
+
+Contact Us
+
+ About sales:
+ 
+sales@w3schools.com
+
+ About errors:
+ 
+help@w3schools.com
+
+  
+
+ 
+ 
+
+  
+
+  
+
+×
+
+   ❮     
+
+     ❯   
+
+HTML
+
+CSS
+
+JAVASCRIPT
+
+SQL
+
+PYTHON
+
+JAVA
+
+PHP
+
+HOW TO
+
+W3.CSS
+
+C
+
+C++
+
+C#
+
+BOOTSTRAP
+
+REACT
+
+MYSQL
+
+JQUERY
+
+EXCEL
+
+XML
+
+DJANGO
+
+NUMPY
+
+PANDAS
+
+NODEJS
+
+DSA
+
+TYPESCRIPT
+
+ANGULAR
+
+ANGULARJS
+
+GIT
+
+POSTGRESQL
+
+MONGODB
+
+ASP
+
+AI
+
+R
+
+GO
+
+KOTLIN
+
+SWIFT
+
+SASS
+
+VUE
+
+GEN AI
+
+SCIPY
+
+CYBERSECURITY
+
+DATA SCIENCE
+
+INTRO TO PROGRAMMING
+
+BASH
+
+RUST
+
+HTML
+ Tutorial
+
+HTML HOME
+
+HTML Introduction
+
+HTML Editors
+
+HTML Basic
+
+HTML Elements
+
+HTML Attributes
+
+HTML Headings
+
+HTML Paragraphs
+
+HTML Styles
+
+HTML Formatting
+
+HTML Quotations
+
+HTML Comments
+
+HTML Colors
+
+Colors
+
+RGB
+
+HEX
+
+HSL
+
+HTML CSS
+
+HTML Links
+
+Links
+
+Link Colors
+
+Link Bookmarks
+
+HTML Images
+
+Images
+
+Image Map
+
+Background Images
+
+The Picture Element
+
+HTML Favicon
+
+HTML Page Title
+
+HTML Tables
+
+HTML Tables
+
+Table Borders
+
+Table Sizes
+
+Table Headers
+
+Padding & Spacing
+
+Colspan & Rowspan
+
+Table Styling
+
+Table Colgroup
+
+HTML Lists
+
+Lists
+
+Unordered Lists
+
+Ordered Lists
+
+Other Lists
+
+HTML Block & Inline
+
+HTML Div
+
+HTML Classes
+
+HTML Id
+
+HTML Iframes
+
+HTML JavaScript
+
+HTML File Paths
+
+HTML Head
+
+HTML Layout
+
+HTML Responsive
+
+HTML Computercode
+
+HTML Semantics
+
+HTML Style Guide
+
+HTML Entities
+
+HTML Symbols
+
+HTML Emojis
+
+HTML Charsets
+
+HTML URL Encode
+
+HTML vs. XHTML
+
+HTML
+ Forms
+
+HTML Forms
+
+HTML Form Attributes
+
+HTML Form Elements
+
+HTML Input Types
+
+HTML Input Attributes
+
+Input Form Attributes
+
+HTML
+ Graphics
+
+HTML Canvas
+
+HTML SVG
+
+HTML
+ Media
+
+HTML Media
+
+HTML Video
+
+HTML Audio
+
+HTML Plug-ins
+
+HTML YouTube
+
+HTML
+ APIs
+
+HTML Web APIs
+
+HTML Geolocation
+
+HTML Drag and Drop
+
+HTML Web Storage
+
+HTML Web Workers
+
+HTML SSE
+
+HTML
+ Examples
+
+HTML Examples
+
+HTML Editor
+
+HTML Quiz
+
+HTML Exercises
+
+HTML Website
+
+HTML Syllabus
+
+HTML Study Plan
+
+HTML Interview Prep
+
+HTML Bootcamp
+
+HTML Certificate
+
+HTML Summary
+
+HTML Accessibility
+
+HTML
+ References
+
+HTML Tag List
+
+HTML Attributes
+
+HTML Global Attributes
+
+HTML Browser Support
+
+HTML Events
+
+HTML Colors
+
+HTML Canvas
+
+HTML Audio/Video
+
+HTML Doctypes
+
+HTML Character Sets
+
+HTML URL Encode
+
+HTML Lang Codes
+
+HTTP Messages
+
+HTTP Methods
+
+PX to EM Converter
+
+Keyboard Shortcuts
+
+HTML 
+Tables
+
+❮ Previous
+
+Next ❯
+
+HTML tables allow web developers to arrange data into rows and 
+columns.
+
+Example
+
+Company
+
+Contact
+
+Country
+
+Alfreds Futterkiste
+
+Maria Anders
+
+Germany
+
+Centro comercial Moctezuma
+
+Francisco Chang
+
+Mexico
+
+Ernst Handel
+
+Roland Mendel
+
+Austria
+
+Island Trading
+
+Helen Bennett
+
+UK
+
+Laughing Bacchus Winecellars
+
+Yoshi Tannamuri
+
+Canada
+
+Magazzini Alimentari Riuniti
+
+Giovanni Rovelli
+
+Italy
+
+Try it Yourself »
+
+Define an HTML Table
+
+A table in HTML consists of table cells inside rows and columns.
+
+Example
+
+A simple HTML table:
+
+<table>
+ 
+<tr>
+    <th>Company</th>
+
+    <th>Contact</th> 
+    <th>Country</th>
+
+ 
+</tr>
+ 
+<tr>
+    <td>Alfreds Futterkiste</td>
+
+    <td>Maria 
+ Anders</td> 
+    <td>Germany</td>
+
+ 
+</tr>
+  <tr>
+    <td>Centro 
+ comercial Moctezuma</td>
+
+    <td>Francisco 
+ Chang</td> 
+    <td>Mexico</td>
+
+  </tr>
+</table>
+
+Try it Yourself »
+
+Table Cells
+
+Each table cell is defined by a
+
+<td>
+ and a 
+</td>
+ tag.
+
+td
+ 
+stands for table data.
+
+Everything between 
+<td>
+ and 
+</td>
+ 
+is the content of a table cell.
+
+Example
+
+<table>
+ 
+<tr>
+    <td>Emil</td>
+
+    <td>Tobias</td> 
+    <td>Linus</td>
+
+ 
+</tr>
+</table>
+
+Try it Yourself »
+
+Note:
+ A table cell can contain 
+all sorts of HTML elements: text, images, lists, links, other tables, etc.
+
+Table Rows
+
+Each table row starts with a 
+
+<tr>
+ and ends with a 
+</tr>
+ tag.
+
+tr
+ 
+stands for table row.
+
+Example
+
+<table>
+ 
+<tr>
+    <td>Emil</td>
+
+    <td>Tobias</td> 
+    <td>Linus</td>
+
+ 
+</tr>
+ 
+<tr>
+    <td>16</td>
+
+    <td>14</td> 
+    <td>10</td>
+
+ 
+</tr>
+</table>
+
+Try it Yourself »
+
+You can have as many rows as you like in a table; just make sure that the number of cells are the same in each row.
+
+Note:
+ There are times when a row can have less or more cells than another. You will learn about that in a later chapter.
+
+Table Headers
+
+Sometimes you want your cells to be table header cells. In those cases use the
+
+<th>
+ tag instead of the
+
+<td>
+ tag:
+
+th
+ 
+stands for table header.
+
+Example
+
+Let the first row be table header cells:
+
+<table>
+ 
+<tr>
+    <th>Person 1</th>
+
+    <th>Person 2</th> 
+    <th>Person 
+ 3</th>
+
+ 
+</tr>
+ 
+<tr>
+    <td>Emil</td>
+
+    <td>Tobias</td> 
+    <td>Linus</td>
+
+ 
+</tr>
+ 
+<tr>
+    <td>16</td>
+
+    <td>14</td> 
+    <td>10</td>
+
+ 
+</tr>
+</table>
+
+Try it Yourself »
+
+By default, the text in 
+<th>
+ elements 
+are bold and centered, but you can change that with CSS. 
+
+HTML Table Tags
+
+Tag
+
+Description
+
+<table>
+
+Defines a table
+
+<th>
+
+Defines a header cell in a table
+
+<tr>
+
+Defines a row in a table
+
+<td>
+
+Defines a cell in a table
+
+<caption>
+
+Defines a table caption
+
+<colgroup>
+
+Specifies a group of one or more columns in a table for formatting
+
+<col>
+
+Specifies column properties for each column within a <colgroup> element
+
+<thead>
+
+Groups the header content in a table
+
+<tbody>
+
+Groups the body content in a table
+
+<tfoot>
+
+Groups the footer content in a table
+
+For a complete list of all available HTML tags, visit our 
+HTML Tag Reference
+.
+
+Video: HTML Tables
+
+❮ Previous
+
+Next ❯
+
+LEARN MORE
+
+Styling Tables
+
+Filter Table
+
+Sort Table
+
+Responsive Table
+
+Zebra Striped Table
+
+★
+
++1
+
+ Sign in to track progress
+ 
+
+COLOR PICKER
+
+REMOVE ADS
+
+PLUS
+
+SPACES
+
+GET CERTIFIED
+
+FOR TEACHERS
+
+FOR BUSINESS
+
+CONTACT US
+
+×
+
+Contact Sales
+
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+
+Report Error
+
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+
+Top Tutorials
+
+HTML Tutorial
+
+CSS Tutorial
+
+JavaScript Tutorial
+
+How To Tutorial
+
+SQL Tutorial
+
+Python Tutorial
+
+W3.CSS Tutorial
+
+Bootstrap Tutorial
+
+PHP Tutorial
+
+Java Tutorial
+
+C++ Tutorial
+
+jQuery Tutorial
+
+Top References
+
+HTML Reference
+
+CSS Reference
+
+JavaScript Reference
+
+SQL Reference
+
+Python Reference
+
+W3.CSS Reference
+
+Bootstrap Reference
+
+PHP Reference
+
+HTML Colors
+
+Java Reference
+
+AngularJS Reference
+
+jQuery Reference
+
+Top Examples
+
+HTML Examples
+
+CSS Examples
+
+JavaScript Examples
+
+How To Examples
+
+SQL Examples
+
+Python Examples
+
+W3.CSS Examples
+
+Bootstrap Examples
+
+PHP Examples
+
+Java Examples
+
+XML Examples
+
+jQuery Examples
+
+Get Certified
+
+HTML Certificate
+
+CSS Certificate
+
+JavaScript Certificate
+
+Front End Certificate
+
+SQL Certificate
+
+Python Certificate
+
+PHP Certificate
+
+jQuery Certificate
+
+Java Certificate
+
+C++ Certificate
+
+C# Certificate
+
+XML Certificate
+
+
+
+
+
+
+
+
+
+FORUM
+
+ABOUT
+
+ACADEMY
+
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+
+of all content. While using W3Schools, you agree to have read and accepted our 
+terms of use
+, 
+
+cookie and privacy policy
+.
+
+Copyright 1999-2025
+ by Refsnes Data. All Rights Reserved.
+
+W3Schools is Powered by W3.CSS
+.
+
+---
+
+[URL] https://www.w3schools.com
+W3Schools Online Web Tutorials
+
+ Tutorials
+ 
+
+ References
+ 
+
+ Exercises
+ 
+
+ Certificates
+ 
+
+ Menu
+ 
+
+ Search field
+ 
+
+×
+
+See More
+
+ 
+
+Sign In
+
+★
+
++1
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+
+
+My W3Schools
+
+Tutorials
+
+  
+ 
+
+References
+
+  
+ 
+
+Exercises
+
+  
+ 
+
+Certificates
+
+  
+ 
+
+Spaces
+
+Get Certified
+
+Plus
+
+Academy
+
+All our Services
+
+  
+ 
+
+Logout
+
+  
+
+  
+
+  
+
+  
+
+×
+
+Tutorials
+
+ Tutorials filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+Learn
+
+ HTML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ RWD
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bootstrap
+ 
+
+ Overview
+ 
+
+Learn
+
+ W3.CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Sass
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Colors
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Icons
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SVG
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Canvas
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Graphics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ UTF-8 and Emojis
+ 
+
+ Reference
+ 
+
+Learn
+
+ How To
+ 
+
+ Tutorial
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ JavaScript
+ 
+
+Learn
+
+ JavaScript
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ React
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ jQuery
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Vue
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Angular
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AngularJS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ JSON
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ AJAX
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AppML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ W3.JS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ Backend
+ 
+
+Learn
+
+ Python
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ MySQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PHP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Java
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C++
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C#
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ R
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Kotlin
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Rust
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Go
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Django
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PostgreSQL
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ TypeScript
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ASP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Node.js
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Raspberry Pi
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Swift
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Git
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bash
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ MongoDB
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ XML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+×
+
+References
+
+ References filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML Tags 
+Reference
+
+ CSS 
+Reference
+
+ W3.CSS 
+Reference
+
+ Bootstrap 3 
+Reference
+
+ Bootstrap 4 
+Reference
+
+ Color 
+Names
+
+ Icons 
+Reference
+
+ SVG 
+Reference
+
+ Canvas 
+Reference
+
+ Sass 
+Reference
+
+ UTF-8 Charset 
+Reference
+
+ UTF-8 Emojis 
+Reference
+
+ JavaScript
+ 
+
+ JavaScript 
+Reference
+
+ jQuery 
+Reference
+
+ Vue 
+Reference
+
+ Angular 
+Reference
+
+ JSON 
+Reference
+
+ AppML 
+Reference
+
+ W3.JS 
+Reference
+
+ Backend
+ 
+
+ Python 
+Reference
+
+ SQL 
+Reference
+
+ MySQL 
+Reference
+
+ PHP 
+Reference
+
+ Java 
+Reference
+
+ C 
+Reference
+
+ C++ 
+Reference
+
+ Django 
+Reference
+
+ ASP 
+Reference
+
+ Node.js 
+Reference
+
+ XML 
+Reference
+
+×
+
+Exercises
+
+ Excercises filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ CSS
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 3
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 4
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 5
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ React
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ jQuery
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Vue
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Angular
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ MySQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PHP
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Java
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C++
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C#
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ R
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Kotlin
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Django
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Node.js
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PostgreSQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ TypeScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Git
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bash
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Go
+ 
+
+ Exercise
+ 
+
+ MongoDB
+ 
+
+ Exercise
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+×
+
+Certificates
+
+ Filter field for certifications
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ CSS
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 3
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 4
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 5
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ React
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ jQuery
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Vue
+ 
+
+ Certificate
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ SQL
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ MySQL
+ 
+
+ Certificate
+ 
+
+ PHP
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Java
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C
+ 
+
+ Certificate
+ 
+
+ C++
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C#
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ R
+ 
+
+ Course
+ 
+
+ Django
+ 
+
+ Certificate
+ 
+
+ NodeJS
+ 
+
+ Certificate
+ 
+
+ TypeScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ XML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Cyber Security
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Accessibility
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exam
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+×
+
+All Our Services
+
+Dark mode
+
+
+
+ Services filter input
+ 
+
+×
+
+ W3Schools offers a wide range of services and products for
+ beginners and professionals,
+ 
+
+ helping millions of people everyday to learn and master new
+ skills.
+ 
+
+Free Tutorials
+
+ Enjoy our free tutorials like millions of other internet
+ users since 1999
+ 
+
+References
+
+ Explore our selection of references covering all popular
+ coding languages
+ 
+
+Create a Website
+
+ Create your own website with
+ 
+W3Schools Spaces
+
+ - no setup required
+ 
+
+Exercises
+
+Test your skills with different exercises
+
+Quizzes
+
+Test yourself with multiple choice questions
+
+Get Certified
+
+Document your knowledge
+
+Log in / Sign Up
+
+ Create a free account to track your progress
+ 
+
+Leaderboard
+
+ Earn XP and climb the ranks with different challenges
+ 
+
+Upgrade
+
+ Become a PLUS user and unlock powerful features (ad-free,
+ hosting, support,..)
+ 
+
+Where To Start
+
+ Not sure where you want to start? Follow our guided path
+ 
+
+Code Editor (Try it)
+
+ With our online code editor, you can edit code and view
+ the result in your browser
+ 
+
+Videos
+
+ Learn the basics of HTML in a fun and engaging video
+ tutorial
+ 
+
+Templates
+
+ We have created a bunch of responsive website templates
+ you can use - for free!
+ 
+
+Web Hosting
+
+ Host your own website, and share it to the world with
+ 
+W3Schools Spaces
+
+Create a Server
+
+ Create your own server using Python, PHP, React.js,
+ Node.js, Java, C#, etc.
+ 
+
+How To's
+
+ Large collection of code snippets for HTML, CSS and
+ JavaScript
+ 
+
+CSS Framework
+
+ Build fast and responsive sites using our free
+ 
+W3.CSS
+
+ framework
+ 
+
+Browser Statistics
+
+Read long term trends of browser usage
+
+Typing Speed
+
+Test your typing speed
+
+Color Picker
+
+ Use our color picker to find different RGB, HEX and HSL
+ colors.
+ 
+
+Code Game
+
+ W3Schools Coding Game! Help the lynx collect pine cones
+ 
+
+Newsletter
+
+ Join our newsletter and get access to exclusive content
+ every month
+ 
+
+Emojis Reference
+
+Check out our refererence page with all the emojis supported in HTML
+ 
+😊
+
+UTF-8 Reference
+
+Check out our full UTF-8 Character reference
+
+Community
+
+ Chat, Learn and Connect with Us on Discord
+ 
+
+For Teachers
+
+ Contact us about W3Schools Academy for educational
+ institutions
+ 
+
+For Businesses
+
+ Contact us about W3Schools Academy for your organization
+ 
+
+Contact Us
+
+ About sales:
+ 
+sales@w3schools.com
+
+ About errors:
+ 
+help@w3schools.com
+
+  
+
+ 
+ 
+
+  
+
+  
+
+×
+
+   ❮     
+
+     ❯   
+
+HTML
+
+CSS
+
+JAVASCRIPT
+
+SQL
+
+PYTHON
+
+JAVA
+
+PHP
+
+HOW TO
+
+W3.CSS
+
+C
+
+C++
+
+C#
+
+BOOTSTRAP
+
+REACT
+
+MYSQL
+
+JQUERY
+
+EXCEL
+
+XML
+
+DJANGO
+
+NUMPY
+
+PANDAS
+
+NODEJS
+
+DSA
+
+TYPESCRIPT
+
+ANGULAR
+
+ANGULARJS
+
+GIT
+
+POSTGRESQL
+
+MONGODB
+
+ASP
+
+AI
+
+R
+
+GO
+
+KOTLIN
+
+SWIFT
+
+SASS
+
+VUE
+
+GEN AI
+
+SCIPY
+
+CYBERSECURITY
+
+DATA SCIENCE
+
+INTRO TO PROGRAMMING
+
+BASH
+
+RUST
+
+Learn to Code
+
+ With the world's largest web developer site.
+ 
+
+Not Sure Where To Begin?
+
+HTML
+
+The language for building web pages
+
+Learn HTML
+
+Video Tutorial
+
+HTML Reference
+
+Get Certified
+
+HTML Example:
+
+<!DOCTYPE html>
+
+<html>
+<head>
+
+<title>HTML Tutorial</title>
+</head>
+
+<body>
+
+<h1>This is a heading</h1>
+
+<p>This is a paragraph.</p>
+
+</body>
+
+</html>
+ 
+
+Try it Yourself
+
+CSS
+
+The language for styling web pages
+
+Learn CSS
+
+CSS Reference
+
+Get Certified
+
+CSS Example:
+
+body {
+
+  background-color: lightblue;
+}
+
+h1 {
+
+  color: white;
+
+  text-align: center;
+}
+p {
+  font-family: verdana;
+}
+
+Try it Yourself
+
+JavaScript
+
+The language for programming web pages
+
+Learn JavaScript
+
+JavaScript Reference
+
+Get Certified
+
+JavaScript Example:
+
+<button onclick="myFunction()">Click Me!</button>
+
+<script>
+
+function myFunction() {
+
+   let x = document.getElementById("demo");
+
+  x.style.fontSize = "25px"; 
+
+  x.style.color = "red"; 
+}
+
+</script>
+ 
+
+Try it Yourself
+
+Python
+
+A popular programming language
+
+Learn Python
+
+Python Reference
+
+Get Certified
+
+Python Example:
+
+ if 5 > 2:
+  print("Five is greater than two!")
+ 
+
+Try it Yourself
+
+SQL
+
+A language for accessing databases
+
+Learn SQL
+
+SQL Reference
+
+Get Certified
+
+SQL Example:
+
+ SELECT * FROM Customers
+
+ WHERE Country='Mexico';
+ 
+
+Try it Yourself
+
+PHP
+
+A web server programming language
+
+Learn PHP
+
+jQuery
+
+A JS library for developing web pages
+
+Learn jQuery
+
+Java
+
+A programming language
+
+Learn Java
+
+C++
+
+A programming language
+
+Learn C++
+
+W3.CSS
+
+A CSS framework for faster and better responsive web pages
+
+Learn W3.CSS
+
+Bootstrap
+
+A CSS framework for designing better web pages
+
+Learn Bootstrap
+
+C
+
+C#
+
+R
+
+Kotlin
+
+Node.js
+
+React
+
+JSON
+
+Vue
+
+MySQL
+
+XML
+
+Sass
+
+Icons
+
+RWD
+
+Graphics
+
+SVG
+
+Canvas
+
+Raspberry Pi
+
+Cyber
+ Security
+
+Colors
+
+Git
+
+Matplotlib
+
+NumPy
+
+Pandas
+
+SciPy
+
+ASP
+
+AngularJS
+
+AppML
+
+Go
+
+TypeScript
+
+Django
+
+MongoDB
+
+Statistics
+
+Data Science
+
+PostgreSQL
+
+HowTo
+
+Rust
+
+Spaces
+
+Typing Speed
+
+Excel
+
+DSA - D
+ata 
+S
+tructures and 
+A
+lgorithms
+
+Machine Learning
+
+Artificial Intelligence
+
+Introduction to Programming
+
+Bash
+
+Swift
+
+Angular
+
+Log in 
+/ Sign Up
+
+Create a 
+free
+ account to track your progress, and get access to more features and learning materials.
+
+Sign Up for Free
+
+Code Editor
+
+With our online code editor, you can edit code and view the result in your browser
+
+Frontend
+
+Backend
+
+Try Frontend Editor (HTML/CSS/JS)
+
+Try Backend Editor (Python/PHP/Java/C..)
+
+W3Schools Spaces
+
+If you want to create your own website, check out 
+W3Schools Spaces
+.
+
+It is free to use, and does not require any setup:
+
+Learn More
+
+Become a Plus User
+
+And unlock powerful features:
+
+Browse W3Schools 
+without ads
+
+Build and host Websites
+
+Unlimited challenges
+
+Unlimited practice tests
+
+Get extra credits
+
+Priority support
+
+Learn More
+
+For Teachers
+
+Streamline your teaching:
+
+Manage your classroom
+
+Ready-to-use learning materials
+
+Customize study plans
+
+Track student progress
+
+Interactive coding challenges
+
+Learn More
+
+Color Picker
+
+W3Schools' famous color picker:
+
+Code Game
+
+Help the Lynx collect pine cones!
+
+Play Game
+
+Exercises and Quizzes
+
+Test your skills!
+
+Exercises
+
+Quizzes
+
+Web Templates
+
+Browse our selection of 
+free
+ responsive HTML Templates
+
+Browse Templates
+
+Kickstart your career
+
+Get certified by completing a course
+
+Get started
+
+w
+3
+s
+c
+h
+o
+o
+l
+s
+ 
+C
+E
+R
+T
+I
+F
+I
+E
+D
+ 
+ 
+.
+ 
+ 
+2
+0
+2
+5
+
+How To Section
+
+Code snippets for HTML, CSS and JavaScript
+
+For example, how to create a slideshow:
+
+Learn How To
+
+★
+
++1
+
+ Sign in to track progress
+ 
+
+ 
+
+PLUS
+
+SPACES
+
+GET CERTIFIED
+
+FOR TEACHERS
+
+FOR BUSINESS
+
+CONTACT US
+
+×
+
+Contact Sales
+
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+
+Report Error
+
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+
+Top Tutorials
+
+HTML Tutorial
+
+CSS Tutorial
+
+JavaScript Tutorial
+
+How To Tutorial
+
+SQL Tutorial
+
+Python Tutorial
+
+W3.CSS Tutorial
+
+Bootstrap Tutorial
+
+PHP Tutorial
+
+Java Tutorial
+
+C++ Tutorial
+
+jQuery Tutorial
+
+Top References
+
+HTML Reference
+
+CSS Reference
+
+JavaScript Reference
+
+SQL Reference
+
+Python Reference
+
+W3.CSS Reference
+
+Bootstrap Reference
+
+PHP Reference
+
+HTML Colors
+
+Java Reference
+
+AngularJS Reference
+
+jQuery Reference
+
+Top Examples
+
+HTML Examples
+
+CSS Examples
+
+JavaScript Examples
+
+How To Examples
+
+SQL Examples
+
+Python Examples
+
+W3.CSS Examples
+
+Bootstrap Examples
+
+PHP Examples
+
+Java Examples
+
+XML Examples
+
+jQuery Examples
+
+Get Certified
+
+HTML Certificate
+
+CSS Certificate
+
+JavaScript Certificate
+
+Front End Certificate
+
+SQL Certificate
+
+Python Certificate
+
+PHP Certificate
+
+jQuery Certificate
+
+Java Certificate
+
+C++ Certificate
+
+C# Certificate
+
+XML Certificate
+
+
+
+
+
+
+
+
+
+FORUM
+
+ABOUT
+
+ACADEMY
+
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+
+of all content. While using W3Schools, you agree to have read and accepted our 
+terms of use
+, 
+
+cookie and privacy policy
+.
+
+Copyright 1999-2025
+ by Refsnes Data. All Rights Reserved.
+
+W3Schools is Powered by W3.CSS
+.
+
+---
+
+[URL] https://www.w3schools.com/academy/index.php
+Teach Coding
+
+ Tutorials
+ 
+
+ References
+ 
+
+ Exercises
+ 
+
+ Certificates
+ 
+
+ Menu
+ 
+
+ Search field
+ 
+
+×
+
+See More
+
+ 
+
+Sign In
+
+★
+
++1
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+
+
+My W3Schools
+
+Tutorials
+
+  
+ 
+
+References
+
+  
+ 
+
+Exercises
+
+  
+ 
+
+Certificates
+
+  
+ 
+
+Spaces
+
+Get Certified
+
+Plus
+
+Academy
+
+All our Services
+
+  
+ 
+
+Logout
+
+  
+
+  
+
+  
+
+  
+
+×
+
+Tutorials
+
+ Tutorials filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+Learn
+
+ HTML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ RWD
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bootstrap
+ 
+
+ Overview
+ 
+
+Learn
+
+ W3.CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Sass
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Colors
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Icons
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SVG
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Canvas
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Graphics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ UTF-8 and Emojis
+ 
+
+ Reference
+ 
+
+Learn
+
+ How To
+ 
+
+ Tutorial
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ JavaScript
+ 
+
+Learn
+
+ JavaScript
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ React
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ jQuery
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Vue
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Angular
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AngularJS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ JSON
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ AJAX
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AppML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ W3.JS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ Backend
+ 
+
+Learn
+
+ Python
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ MySQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PHP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Java
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C++
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C#
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ R
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Kotlin
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Rust
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Go
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Django
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PostgreSQL
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ TypeScript
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ASP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Node.js
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Raspberry Pi
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Swift
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Git
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bash
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ MongoDB
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ XML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+×
+
+References
+
+ References filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML Tags 
+Reference
+
+ CSS 
+Reference
+
+ W3.CSS 
+Reference
+
+ Bootstrap 3 
+Reference
+
+ Bootstrap 4 
+Reference
+
+ Color 
+Names
+
+ Icons 
+Reference
+
+ SVG 
+Reference
+
+ Canvas 
+Reference
+
+ Sass 
+Reference
+
+ UTF-8 Charset 
+Reference
+
+ UTF-8 Emojis 
+Reference
+
+ JavaScript
+ 
+
+ JavaScript 
+Reference
+
+ jQuery 
+Reference
+
+ Vue 
+Reference
+
+ Angular 
+Reference
+
+ JSON 
+Reference
+
+ AppML 
+Reference
+
+ W3.JS 
+Reference
+
+ Backend
+ 
+
+ Python 
+Reference
+
+ SQL 
+Reference
+
+ MySQL 
+Reference
+
+ PHP 
+Reference
+
+ Java 
+Reference
+
+ C 
+Reference
+
+ C++ 
+Reference
+
+ Django 
+Reference
+
+ ASP 
+Reference
+
+ Node.js 
+Reference
+
+ XML 
+Reference
+
+×
+
+Exercises
+
+ Excercises filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ CSS
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 3
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 4
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 5
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ React
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ jQuery
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Vue
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Angular
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ MySQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PHP
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Java
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C++
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C#
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ R
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Kotlin
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Django
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Node.js
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PostgreSQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ TypeScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Git
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bash
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Go
+ 
+
+ Exercise
+ 
+
+ MongoDB
+ 
+
+ Exercise
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+×
+
+Certificates
+
+ Filter field for certifications
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ CSS
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 3
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 4
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 5
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ React
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ jQuery
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Vue
+ 
+
+ Certificate
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ SQL
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ MySQL
+ 
+
+ Certificate
+ 
+
+ PHP
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Java
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C
+ 
+
+ Certificate
+ 
+
+ C++
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C#
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ R
+ 
+
+ Course
+ 
+
+ Django
+ 
+
+ Certificate
+ 
+
+ NodeJS
+ 
+
+ Certificate
+ 
+
+ TypeScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ XML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Cyber Security
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Accessibility
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exam
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+×
+
+All Our Services
+
+Dark mode
+
+
+
+ Services filter input
+ 
+
+×
+
+ W3Schools offers a wide range of services and products for
+ beginners and professionals,
+ 
+
+ helping millions of people everyday to learn and master new
+ skills.
+ 
+
+Free Tutorials
+
+ Enjoy our free tutorials like millions of other internet
+ users since 1999
+ 
+
+References
+
+ Explore our selection of references covering all popular
+ coding languages
+ 
+
+Create a Website
+
+ Create your own website with
+ 
+W3Schools Spaces
+
+ - no setup required
+ 
+
+Exercises
+
+Test your skills with different exercises
+
+Quizzes
+
+Test yourself with multiple choice questions
+
+Get Certified
+
+Document your knowledge
+
+Log in / Sign Up
+
+ Create a free account to track your progress
+ 
+
+Leaderboard
+
+ Earn XP and climb the ranks with different challenges
+ 
+
+Upgrade
+
+ Become a PLUS user and unlock powerful features (ad-free,
+ hosting, support,..)
+ 
+
+Where To Start
+
+ Not sure where you want to start? Follow our guided path
+ 
+
+Code Editor (Try it)
+
+ With our online code editor, you can edit code and view
+ the result in your browser
+ 
+
+Videos
+
+ Learn the basics of HTML in a fun and engaging video
+ tutorial
+ 
+
+Templates
+
+ We have created a bunch of responsive website templates
+ you can use - for free!
+ 
+
+Web Hosting
+
+ Host your own website, and share it to the world with
+ 
+W3Schools Spaces
+
+Create a Server
+
+ Create your own server using Python, PHP, React.js,
+ Node.js, Java, C#, etc.
+ 
+
+How To's
+
+ Large collection of code snippets for HTML, CSS and
+ JavaScript
+ 
+
+CSS Framework
+
+ Build fast and responsive sites using our free
+ 
+W3.CSS
+
+ framework
+ 
+
+Browser Statistics
+
+Read long term trends of browser usage
+
+Typing Speed
+
+Test your typing speed
+
+Color Picker
+
+ Use our color picker to find different RGB, HEX and HSL
+ colors.
+ 
+
+Code Game
+
+ W3Schools Coding Game! Help the lynx collect pine cones
+ 
+
+Newsletter
+
+ Join our newsletter and get access to exclusive content
+ every month
+ 
+
+Emojis Reference
+
+Check out our refererence page with all the emojis supported in HTML
+ 
+😊
+
+UTF-8 Reference
+
+Check out our full UTF-8 Character reference
+
+Community
+
+ Chat, Learn and Connect with Us on Discord
+ 
+
+For Teachers
+
+ Contact us about W3Schools Academy for educational
+ institutions
+ 
+
+For Businesses
+
+ Contact us about W3Schools Academy for your organization
+ 
+
+Contact Us
+
+ About sales:
+ 
+sales@w3schools.com
+
+ About errors:
+ 
+help@w3schools.com
+
+  
+
+ 
+ 
+
+  
+
+  
+
+×
+
+   ❮   
+
+     ❯   
+
+HTML
+
+CSS
+
+JAVASCRIPT
+
+SQL
+
+PYTHON
+
+JAVA
+
+PHP
+
+HOW TO
+
+W3.CSS
+
+C
+
+C++
+
+C#
+
+BOOTSTRAP
+
+REACT
+
+MYSQL
+
+JQUERY
+
+EXCEL
+
+XML
+
+DJANGO
+
+NUMPY
+
+PANDAS
+
+NODEJS
+
+DSA
+
+TYPESCRIPT
+
+SWIFT
+
+ANGULAR
+
+ANGULARJS
+
+GIT
+
+POSTGRESQL
+
+MONGODB
+
+ASP
+
+AI
+
+R
+
+GO
+
+KOTLIN
+
+SWIFT
+
+SASS
+
+VUE
+
+GEN AI
+
+SCIPY
+
+CYBERSECURITY
+
+DATA SCIENCE
+
+INTRO TO PROGRAMMING
+
+BASH
+
+RUST
+
+W3Schools Academy
+
+HOME
+
+Study Plan
+
+Certifications
+
+Online IDE
+
+Hands-on Learning
+
+Track Student Progress
+
+Teaching Materials
+
+Articles for Teachers
+
+Syllabus
+
+Start Teaching Coding
+
+Code Challenges
+
+Coding Exercises
+
+Assignments
+
+IDE for Education
+
+How TO
+
+Setup Overview
+
+Create a Class
+
+Assign Learning Content
+
+Assign Student Activities
+
+Student Invitations
+
+ W3Schools Academy
+ 
+
+Tools for teaching coding
+
+Supporting teachers, helping students
+
+Purchase now
+
+Product demo ▸
+
+Ready-made study plans
+
+Interactive challenges
+
+Collaboration projects
+
+Auto-graded exams
+
+Web hosting and deployment
+
+Less admin, more teaching
+
+Focus on what you do best: teaching.
+ Everything is structured and easy to manage, so you spend less time organizing and more time guiding your students.
+
+Everything in one place
+
+No switching between platforms.
+
+Valuable insights
+
+Track student progress and identify learning gaps.
+
+Simple to use
+
+No installations, no complicated setup.
+
+No experience needed
+
+Suits both beginners and experienced teachers.
+
+All in one platform
+
+We know you already manage multiple platforms,
+ LMS tools, communication apps, tracking systems,
+ homework platforms, and digital textbooks.
+
+W3Schools Academy makes it easier to teach coding by keeping 
+ everything in one place. No extra software, no complicated setup.
+
+We know you already manage multiple platforms. LMS tools, communication apps, tracking systems, homework platforms, and digital textbooks.
+
+W3Schools Academy makes it easier to teach coding by keeping 
+ everything in one place. No extra software, no complicated setup.
+
+Product demo
+
+Access to all
+certification exams
+
+Students get access to all W3Schools certification exams.
+
+ Each exam is automatically graded, giving you a clear
+
+ overview of your students' progress without extra work.
+
+Certificates are a great way for students
+
+ to prove their skills and add something
+
+ valuable to their portfolio.
+
+Read more
+
+Support your students at every step
+
+From the first lesson to the final exam, students progress through structured courses,
+ hands-on challenges, and certification exams, building real skills and staying focused.
+
+Step-by-step materials
+
+Tutorials that break down coding concepts into manageable parts, making them easy to understand.
+
+Read more 
+
+Progress is always visible
+
+Students can see what they've completed and what's next, making it easier to stay on track.
+
+Read more 
+
+Learning by doing
+
+Coding challenges and projects help them explore, experiment, and apply what they learn.
+
+Read more 
+
+Certifications that matter
+
+When students pass the final exam, they earn a certificate that proves their skills.
+
+Read more 
+
+Online IDE for your classroom
+
+With W3Schools Spaces, students can build and test projects directly in the browser, no setup required. It's
+ an easy way for students to apply their skills, experiment with code, and share their work with others.
+
+30+ coding languages
+
+Students can build projects using HTML, CSS, JavaScript, Python, and more.
+
+Quick start with templates
+
+Students can choose from over 75 templates or customize their own.
+
+Create projects their way
+
+Students can build websites, web apps, or fullstack solutions.
+
+Read more
+
+The tools that give you control
+
+Teacher dashboard
+
+Track student progress, manage assignments, and get real-time insights.
+
+Read more 
+
+Study plans
+
+Save time with ready-made study plans or customize them to fit your classroom.
+
+Read more 
+
+Challenges & projects
+
+Practice with challenges and projects, working alone or in teams. Use the library or create your own.
+
+Read more 
+
+Learning content
+
+Ready-made courses and tutorials, to keep learning structured and up to date.
+
+Read more 
+
+Online IDE
+
+For building websites and applications. Code, test, and deploy. Easy to use, no setup required.
+
+Read more 
+
+Exams & certifications
+
+Assess student skills with exams and certifications, giving them proof of their achievements.
+
+Read more 
+
+Stay updated,
+with 40+ tutorials
+
+Keeping up with new technologies isn't always easy. New frameworks and languages appear all the time, and it can feel overwhelming on top of your work in the classroom.
+
+We're here to help you stay confident and up to date with best practices, so you can explore coding concepts at your own pace before introducing them to your students.
+
+Read more
+
+Student data stays private and secure
+
+W3Schools Academy is designed for education, not data collection.
+
+ Schools and organizations can trust that student information is protected.
+
+No targeted ads or data sharing
+
+Student data is not used for marketing or sold to third parties.
+
+Minimal data collection
+
+We only collect what's necessary for learning, nothing more.
+
+Built to meet privacy standards
+
+Complies with GDPR, FERPA, COPPA, and other regulations to keep student data safe.
+
+Control over student data
+
+Teachers and students own their content and can request access or deletion at any time.
+
+Secure by design
+
+Includes encryption, secure access controls, and regular security updates.
+
+Transparent Practices
+
+We are transparent about how we use data and provide tools for managing privacy.
+
+What educators say
+
+Nesta Paul Katende
+
+Founder & CEO in Otic Foundation
+
+We chose W3Schools Academy because of its proven ability to deliver high-quality education. With clear, concise, and interactive tutorials, W3Schools makes learning accessible to everyone.
+
+Brian Moran
+
+Co-Founder in Boolean Girl
+
+Boolean Girl was looking for a single platform to teach Python and Web development to students. We already used W3Schools as a reference platform in our teaching so it made sense to also use the development environment.
+
+Gavin Taylor
+
+Head of Adult Education in LearnTech
+
+W3Schools classroom solution allows students to complete the courses, and our tutors to monitor progress, set goals and provide support where needed. We recommend this classroom tool with W3Schools courses.
+
+Supporting teachers
+for 25+ years
+
+For over 25 years, W3Schools has been a trusted resource for coding education. While other platforms cover many subjects, we focus only on programming.
+
+Our courses, challenges, and exams are designed to help students build real coding skills, making it easier for teachers to create structured and engaging lessons.
+
+Tools your budget can afford
+
+$5.99
+
+/student per month
+
+Admin dashboard
+
+All exams with certifications
+
+Track students progress
+
+Code challenges
+
+Study plans
+
+Collaboration tools
+
+Fullstack Spaces
+
+Ad-free learning
+
+Minimum 10 students and 3-month commitment required
+
+Purchase now
+
+Join a growing network
+
+W3Schools has been a trusted resource for millions of learners worldwide.
+
+With a global reach and decades of experience,
+
+ we provide you a platform that supports both teachers and students.
+
+3.5B+
+
+Pages displayed yearly
+
+70M+
+
+Monthly visitors
+
+25+
+
+Years in business
+
+Frequently asked questions
+
+Do students need a W3Schools account?
+
+Yes. Each student gets their own W3Schools login. If a student already has an account, they can continue to use it.
+
+Do I need to install anything?
+
+No. You only need a browser and internet connection.
+
+Can I create different study plans for my students?
+
+Yes. You can make individual adjustments as you see fit for your students.
+
+Can I see how my students are doing?
+
+Yes. You can track student activity, results, and progress in real time.
+
+Do students get feedback on their work?
+
+Yes. The teachers can give manual feedback through messages in their classroom. Students get automatic feedback by the system for code challenges and quizzes.
+
+Can I add more than one teacher to a class?
+
+Yes. You can add other teachers or admins to the same class.
+
+Can students work from home and at their own pace?
+
+Yes. Students can log in anytime and work from anywhere, at their own pace.
+
+Can students earn certificates?
+
+Yes. You can schedule certification exams. Students get three attempts and receive a W3Schools certificate if they pass.
+
+How is the price calculated?
+
+The price is $5.99 per student per month. Minimum 10 students and 3 months required.
+
+What happens after a student license expires?
+
+When a student license expires, you need to renew it to keep access. The student's data is saved and not deleted.
+
+Is the student data safe?
+
+Yes. We comply with GDPR and other international privacy laws. Student data is never sold or used for marketing.
+
+ Build with 💚 for teachers
+ 
+
+★
+
++1
+
+ Sign in to track progress
+ 
+
+ 
+
+PLUS
+
+SPACES
+
+GET CERTIFIED
+
+FOR TEACHERS
+
+FOR BUSINESS
+
+CONTACT US
+
+×
+
+Contact Sales
+
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+
+Report Error
+
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+
+Top Tutorials
+
+HTML Tutorial
+
+CSS Tutorial
+
+JavaScript Tutorial
+
+How To Tutorial
+
+SQL Tutorial
+
+Python Tutorial
+
+W3.CSS Tutorial
+
+Bootstrap Tutorial
+
+PHP Tutorial
+
+Java Tutorial
+
+C++ Tutorial
+
+jQuery Tutorial
+
+Top References
+
+HTML Reference
+
+CSS Reference
+
+JavaScript Reference
+
+SQL Reference
+
+Python Reference
+
+W3.CSS Reference
+
+Bootstrap Reference
+
+PHP Reference
+
+HTML Colors
+
+Java Reference
+
+AngularJS Reference
+
+jQuery Reference
+
+Top Examples
+
+HTML Examples
+
+CSS Examples
+
+JavaScript Examples
+
+How To Examples
+
+SQL Examples
+
+Python Examples
+
+W3.CSS Examples
+
+Bootstrap Examples
+
+PHP Examples
+
+Java Examples
+
+XML Examples
+
+jQuery Examples
+
+Get Certified
+
+HTML Certificate
+
+CSS Certificate
+
+JavaScript Certificate
+
+Front End Certificate
+
+SQL Certificate
+
+Python Certificate
+
+PHP Certificate
+
+jQuery Certificate
+
+Java Certificate
+
+C++ Certificate
+
+C# Certificate
+
+XML Certificate
+
+
+
+
+
+
+
+
+
+FORUM
+
+ABOUT
+
+ACADEMY
+
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+
+of all content. While using W3Schools, you agree to have read and accepted our 
+terms of use
+, 
+
+cookie and privacy policy
+.
+
+Copyright 1999-2025
+ by Refsnes Data. All Rights Reserved.
+
+W3Schools is Powered by W3.CSS
+.
+
+---
+
+[URL] https://www.w3schools.com/spaces/index.php
+Create a Free Website | Website Builder | W3Schools.com | W3Schools Spaces
+
+ Tutorials
+ 
+
+ References
+ 
+
+ Exercises
+ 
+
+ Certificates
+ 
+
+ Menu
+ 
+
+ Search field
+ 
+
+×
+
+See More
+
+ 
+
+Sign In
+
+★
+
++1
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+
+
+My W3Schools
+
+Tutorials
+
+  
+ 
+
+References
+
+  
+ 
+
+Exercises
+
+  
+ 
+
+Certificates
+
+  
+ 
+
+Spaces
+
+Get Certified
+
+Plus
+
+Academy
+
+All our Services
+
+  
+ 
+
+Logout
+
+  
+
+  
+
+  
+
+  
+
+×
+
+Tutorials
+
+ Tutorials filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+Learn
+
+ HTML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ RWD
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bootstrap
+ 
+
+ Overview
+ 
+
+Learn
+
+ W3.CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Sass
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Colors
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Icons
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SVG
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Canvas
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Graphics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ UTF-8 and Emojis
+ 
+
+ Reference
+ 
+
+Learn
+
+ How To
+ 
+
+ Tutorial
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ JavaScript
+ 
+
+Learn
+
+ JavaScript
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ React
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ jQuery
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Vue
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Angular
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AngularJS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ JSON
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ AJAX
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AppML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ W3.JS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ Backend
+ 
+
+Learn
+
+ Python
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ MySQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PHP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Java
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C++
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C#
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ R
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Kotlin
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Rust
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Go
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Django
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PostgreSQL
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ TypeScript
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ASP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Node.js
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Raspberry Pi
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Swift
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Git
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bash
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ MongoDB
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ XML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+×
+
+References
+
+ References filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML Tags 
+Reference
+
+ CSS 
+Reference
+
+ W3.CSS 
+Reference
+
+ Bootstrap 3 
+Reference
+
+ Bootstrap 4 
+Reference
+
+ Color 
+Names
+
+ Icons 
+Reference
+
+ SVG 
+Reference
+
+ Canvas 
+Reference
+
+ Sass 
+Reference
+
+ UTF-8 Charset 
+Reference
+
+ UTF-8 Emojis 
+Reference
+
+ JavaScript
+ 
+
+ JavaScript 
+Reference
+
+ jQuery 
+Reference
+
+ Vue 
+Reference
+
+ Angular 
+Reference
+
+ JSON 
+Reference
+
+ AppML 
+Reference
+
+ W3.JS 
+Reference
+
+ Backend
+ 
+
+ Python 
+Reference
+
+ SQL 
+Reference
+
+ MySQL 
+Reference
+
+ PHP 
+Reference
+
+ Java 
+Reference
+
+ C 
+Reference
+
+ C++ 
+Reference
+
+ Django 
+Reference
+
+ ASP 
+Reference
+
+ Node.js 
+Reference
+
+ XML 
+Reference
+
+×
+
+Exercises
+
+ Excercises filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ CSS
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 3
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 4
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 5
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ React
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ jQuery
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Vue
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Angular
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ MySQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PHP
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Java
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C++
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C#
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ R
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Kotlin
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Django
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Node.js
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PostgreSQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ TypeScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Git
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bash
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Go
+ 
+
+ Exercise
+ 
+
+ MongoDB
+ 
+
+ Exercise
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+×
+
+Certificates
+
+ Filter field for certifications
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ CSS
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 3
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 4
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 5
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ React
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ jQuery
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Vue
+ 
+
+ Certificate
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ SQL
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ MySQL
+ 
+
+ Certificate
+ 
+
+ PHP
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Java
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C
+ 
+
+ Certificate
+ 
+
+ C++
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C#
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ R
+ 
+
+ Course
+ 
+
+ Django
+ 
+
+ Certificate
+ 
+
+ NodeJS
+ 
+
+ Certificate
+ 
+
+ TypeScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ XML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Cyber Security
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Accessibility
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exam
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+×
+
+All Our Services
+
+Dark mode
+
+
+
+ Services filter input
+ 
+
+×
+
+ W3Schools offers a wide range of services and products for
+ beginners and professionals,
+ 
+
+ helping millions of people everyday to learn and master new
+ skills.
+ 
+
+Free Tutorials
+
+ Enjoy our free tutorials like millions of other internet
+ users since 1999
+ 
+
+References
+
+ Explore our selection of references covering all popular
+ coding languages
+ 
+
+Create a Website
+
+ Create your own website with
+ 
+W3Schools Spaces
+
+ - no setup required
+ 
+
+Exercises
+
+Test your skills with different exercises
+
+Quizzes
+
+Test yourself with multiple choice questions
+
+Get Certified
+
+Document your knowledge
+
+Log in / Sign Up
+
+ Create a free account to track your progress
+ 
+
+Leaderboard
+
+ Earn XP and climb the ranks with different challenges
+ 
+
+Upgrade
+
+ Become a PLUS user and unlock powerful features (ad-free,
+ hosting, support,..)
+ 
+
+Where To Start
+
+ Not sure where you want to start? Follow our guided path
+ 
+
+Code Editor (Try it)
+
+ With our online code editor, you can edit code and view
+ the result in your browser
+ 
+
+Videos
+
+ Learn the basics of HTML in a fun and engaging video
+ tutorial
+ 
+
+Templates
+
+ We have created a bunch of responsive website templates
+ you can use - for free!
+ 
+
+Web Hosting
+
+ Host your own website, and share it to the world with
+ 
+W3Schools Spaces
+
+Create a Server
+
+ Create your own server using Python, PHP, React.js,
+ Node.js, Java, C#, etc.
+ 
+
+How To's
+
+ Large collection of code snippets for HTML, CSS and
+ JavaScript
+ 
+
+CSS Framework
+
+ Build fast and responsive sites using our free
+ 
+W3.CSS
+
+ framework
+ 
+
+Browser Statistics
+
+Read long term trends of browser usage
+
+Typing Speed
+
+Test your typing speed
+
+Color Picker
+
+ Use our color picker to find different RGB, HEX and HSL
+ colors.
+ 
+
+Code Game
+
+ W3Schools Coding Game! Help the lynx collect pine cones
+ 
+
+Newsletter
+
+ Join our newsletter and get access to exclusive content
+ every month
+ 
+
+Emojis Reference
+
+Check out our refererence page with all the emojis supported in HTML
+ 
+😊
+
+UTF-8 Reference
+
+Check out our full UTF-8 Character reference
+
+Community
+
+ Chat, Learn and Connect with Us on Discord
+ 
+
+For Teachers
+
+ Contact us about W3Schools Academy for educational
+ institutions
+ 
+
+For Businesses
+
+ Contact us about W3Schools Academy for your organization
+ 
+
+Contact Us
+
+ About sales:
+ 
+sales@w3schools.com
+
+ About errors:
+ 
+help@w3schools.com
+
+  
+
+ 
+ 
+
+  
+
+  
+
+×
+
+   ❮   
+
+     ❯   
+
+HTML
+
+CSS
+
+JAVASCRIPT
+
+SQL
+
+PYTHON
+
+JAVA
+
+PHP
+
+HOW TO
+
+W3.CSS
+
+C
+
+C++
+
+C#
+
+BOOTSTRAP
+
+REACT
+
+MYSQL
+
+JQUERY
+
+EXCEL
+
+XML
+
+DJANGO
+
+NUMPY
+
+PANDAS
+
+NODEJS
+
+DSA
+
+TYPESCRIPT
+
+SWIFT
+
+ANGULAR
+
+ANGULARJS
+
+GIT
+
+POSTGRESQL
+
+MONGODB
+
+ASP
+
+AI
+
+R
+
+GO
+
+KOTLIN
+
+SWIFT
+
+SASS
+
+VUE
+
+GEN AI
+
+SCIPY
+
+CYBERSECURITY
+
+DATA SCIENCE
+
+INTRO TO PROGRAMMING
+
+BASH
+
+RUST
+
+Create a Free Website
+
+Code 
+ websites directly in the browser with 
+ 
+W3Schools Spaces
+
+Get Started for Free
+
+No credit card required.
+
+Practice
+
+Coding Skills
+
+kAI
+
+AI Tutor
+
+Build
+
+Websites
+
+Host
+
+Securely
+
+Powerful Code Editor
+
+Front-end, Back-end or Full-stack - the choice is yours
+
+ 
+
+ 
+
+ Choose your Plan
+ 
+
+ By subscribing to a plan you support the W3Schools mission to make
+ 
+
+ learning available to everyone - no matter their background.
+ 
+
+Monthly
+
+Annually
+
+Free
+
+ $0
+ 
+/Forever
+
+This is for you that are beginning to explore coding and web development
+
+Track your progress
+
+Set your goals
+
+Build and host 1 static website
+
+100 credits/month
+ 
+
+Access various AI features like W3Schools kAI coding tutor and interview preparation.
+
+No support
+
+ Get Free
+ 
+
+W3Schools Plus
+
+ $14.99
+ 
+/Month
+
+This is for you that want to learn and reach your goals faster. Build fullstack projects, ad free experience.
+
+Ad-free experience
+
+Unlimited challenges
+
+Unlimited practice tests
+
+Build and host 15 static websites
+
+Build and host 1 full stack server
+
+Choose from 75+ templates
+
+10000 credits/month
+ 
+
+Access various AI features like W3Schools kAI coding tutor and interview preparation.
+
+Cancel anytime
+
+ Get Plus
+ 
+
+W3Schools Academy
+
+For teachers
+
+Spend less time on admin tasks while engaging your students. Help them learn, practice and collaborate. All in one place.
+
+Ad-free for focused learning
+
+Dashboard to manage your classroom
+
+Study plans for structured learning
+
+Track progress with insights
+
+Interactive code challenges and projects
+
+Access to all courses and certification exams
+
+Spaces for building and publishing projects
+
+ Get More Info
+ 
+
+NEW SUBSCRIBER DEAL
+
+25% OFF
+
+FOR A YEAR
+
+USE PROMO CODE:
+
+SPACES25
+
+ 
+
+Want custom domains?
+
+You can also buy a domain or connect an existing one.
+
+Looking to add multiple users?
+
+ Read here for how to get in touch
+ 
+
+ 
+
+k
+AI
+
+Just landed in 
+Spaces
+
+Learn to code more effectively
+ and intelligently with kAI - AI tutor
+
+Get Started for Free
+
+Hi! I'm kAI, W3Schools AI Tutor...
+
+Feel free to ask me any coding-related questions, and I'll do my best to assist you.
+
+I can help you checking your code for errors, improving your code's structure, explaining coding concepts in a clear and understandable way, and more...
+
+I can even create complete websites for you based on your input, so what are you waiting for?
+
+Practice Makes Perfect
+
+Sharpen and Master your development skills with these technologies using 
+Spaces
+.
+
+ 
+
+Get Started for Free
+
+Save Time with Templates
+
+Build powerful websites in just a few clicks
+
+Portfolio
+ 
+
+Blog
+ 
+
+Webshop
+ 
+
+Tutor
+ 
+
+Explore All Templates
+ 
+
+Get Started for Free
+
+Super Simple to Share
+
+Host and Publish Websites in no time
+
+Included for free in all plans
+
+W3Schools subdomain, hosting, and SSL certificate.
+
+Want custom domains?
+
+Buy a domain or transfer an existing one and connect it to your space.
+
+How it works
+
+1. Join W3Schools
+- and create a space
+
+2. Choose a template
+- or start from scratch
+
+3. Edit code directly
+in your browser
+
+4. Share your website
+with the world
+
+Coding Made Easy
+
+All at your fingertips with our easy-to-use 
+code editor
+
+Cloud-based
+
+Terminal & Log
+
+How To Libraries
+
+Database
+
+File Navigator
+
+Package Manager
+
+Analytics
+
+Environment Manager
+
+Get Started for Free
+
+Cloud-Based
+
+Save Time & Money.
+
+No installation required. Access everything in your browser. Get started in seconds.
+
+Get Started for Free
+
+File Navigator
+
+All Your Files in One Place.
+
+Find and switch easily between your code files without leaving the code editor.
+
+Get Started for Free
+
+Terminal and Log
+
+Fix Your Code Faster.
+
+Monitor your code, debug and troubleshoot your work during the development process.
+
+Get Started for Free
+
+Database
+
+Get Full Data Visibility.
+
+Find and preview all the data stored in your website. Anytime, from anywhere.
+
+Get Started for Free
+
+Environment Manager
+
+Increased Control and Security.
+
+Control your website access points to establish secure connections.
+
+Get Started for Free
+
+Package Manager
+
+Find What You Need Quicker.
+
+Search and install frameworks and libraries in just one click.
+
+Get Started for Free
+
+User Analytics
+
+Get Traffic Insights.
+
+Learn from your website visitors to deliver a better user experience.
+
+Get Started for Free
+
+Get Inspired
+
+Connect
+ and 
+share
+ your website with the community to get instant feedback
+
+Get Started for Free
+
+Frequently Asked Questions
+
+     
+What's the difference between 'Basic' and 'Full Stack' Spaces?
+
+With Basic Spaces, you can build frontend websites. Whereas with Fullstack Spaces, you can build frontend and backend websites.
+
+     
+Which programming languages are included in 'Basic' and 'Full Stack' Spaces?
+
+Basic Spaces include HTML, CSS, and Javascript. Full Stack Spaces include everything in Basic Spaces plus PHP, Python, React.js, Vue.js, Node.js, Handlebars, and Django.
+
+     
+How are subscriptions renewed?
+
+Your subscription will be automatically renewed every month.
+
+     
+What happens if I cancel my subscription?
+
+Your access to all the benefits for the paid period of time will continue. However, the subscription will not be renewed automatically.
+
+     
+Can I subscribe to multiple accounts at once?
+
+To subscribe W3Schools accounts for multiple users, you can contact sales@w3schools.com
+
+Have some other questions? 
+Visit our support page
+
+Subscribe for $14.99/month
+
+Cancel anytime.
+
+★
+
++1
+
+ Sign in to track progress
+ 
+
+ 
+
+PLUS
+
+SPACES
+
+GET CERTIFIED
+
+FOR TEACHERS
+
+FOR BUSINESS
+
+CONTACT US
+
+×
+
+Contact Sales
+
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+
+Report Error
+
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+
+Top Tutorials
+
+HTML Tutorial
+
+CSS Tutorial
+
+JavaScript Tutorial
+
+How To Tutorial
+
+SQL Tutorial
+
+Python Tutorial
+
+W3.CSS Tutorial
+
+Bootstrap Tutorial
+
+PHP Tutorial
+
+Java Tutorial
+
+C++ Tutorial
+
+jQuery Tutorial
+
+Top References
+
+HTML Reference
+
+CSS Reference
+
+JavaScript Reference
+
+SQL Reference
+
+Python Reference
+
+W3.CSS Reference
+
+Bootstrap Reference
+
+PHP Reference
+
+HTML Colors
+
+Java Reference
+
+AngularJS Reference
+
+jQuery Reference
+
+Top Examples
+
+HTML Examples
+
+CSS Examples
+
+JavaScript Examples
+
+How To Examples
+
+SQL Examples
+
+Python Examples
+
+W3.CSS Examples
+
+Bootstrap Examples
+
+PHP Examples
+
+Java Examples
+
+XML Examples
+
+jQuery Examples
+
+Get Certified
+
+HTML Certificate
+
+CSS Certificate
+
+JavaScript Certificate
+
+Front End Certificate
+
+SQL Certificate
+
+Python Certificate
+
+PHP Certificate
+
+jQuery Certificate
+
+Java Certificate
+
+C++ Certificate
+
+C# Certificate
+
+XML Certificate
+
+
+
+
+
+
+
+
+
+FORUM
+
+ABOUT
+
+ACADEMY
+
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+
+of all content. While using W3Schools, you agree to have read and accepted our 
+terms of use
+, 
+
+cookie and privacy policy
+.
+
+Copyright 1999-2025
+ by Refsnes Data. All Rights Reserved.
+
+W3Schools is Powered by W3.CSS
+.
+
+---
+
+[URL] https://www.w3schools.com/html/default.asp
+HTML Tutorial
+
+ Tutorials
+ 
+
+ References
+ 
+
+ Exercises
+ 
+
+ Certificates
+ 
+
+ Menu
+ 
+
+ Search field
+ 
+
+×
+
+See More
+
+ 
+
+Sign In
+
+★
+
++1
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+
+
+My W3Schools
+
+Tutorials
+
+  
+ 
+
+References
+
+  
+ 
+
+Exercises
+
+  
+ 
+
+Certificates
+
+  
+ 
+
+Spaces
+
+Get Certified
+
+Plus
+
+Academy
+
+All our Services
+
+  
+ 
+
+Logout
+
+  
+
+  
+
+  
+
+  
+
+×
+
+Tutorials
+
+ Tutorials filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+Learn
+
+ HTML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ RWD
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bootstrap
+ 
+
+ Overview
+ 
+
+Learn
+
+ W3.CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Sass
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Colors
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Icons
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SVG
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Canvas
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Graphics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ UTF-8 and Emojis
+ 
+
+ Reference
+ 
+
+Learn
+
+ How To
+ 
+
+ Tutorial
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ JavaScript
+ 
+
+Learn
+
+ JavaScript
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ React
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ jQuery
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Vue
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Angular
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AngularJS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ JSON
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ AJAX
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AppML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ W3.JS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ Backend
+ 
+
+Learn
+
+ Python
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ MySQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PHP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Java
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C++
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C#
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ R
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Kotlin
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Rust
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Go
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Django
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PostgreSQL
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ TypeScript
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ASP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Node.js
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Raspberry Pi
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Swift
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Git
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bash
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ MongoDB
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ XML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+×
+
+References
+
+ References filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML Tags 
+Reference
+
+ CSS 
+Reference
+
+ W3.CSS 
+Reference
+
+ Bootstrap 3 
+Reference
+
+ Bootstrap 4 
+Reference
+
+ Color 
+Names
+
+ Icons 
+Reference
+
+ SVG 
+Reference
+
+ Canvas 
+Reference
+
+ Sass 
+Reference
+
+ UTF-8 Charset 
+Reference
+
+ UTF-8 Emojis 
+Reference
+
+ JavaScript
+ 
+
+ JavaScript 
+Reference
+
+ jQuery 
+Reference
+
+ Vue 
+Reference
+
+ Angular 
+Reference
+
+ JSON 
+Reference
+
+ AppML 
+Reference
+
+ W3.JS 
+Reference
+
+ Backend
+ 
+
+ Python 
+Reference
+
+ SQL 
+Reference
+
+ MySQL 
+Reference
+
+ PHP 
+Reference
+
+ Java 
+Reference
+
+ C 
+Reference
+
+ C++ 
+Reference
+
+ Django 
+Reference
+
+ ASP 
+Reference
+
+ Node.js 
+Reference
+
+ XML 
+Reference
+
+×
+
+Exercises
+
+ Excercises filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ CSS
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 3
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 4
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 5
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ React
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ jQuery
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Vue
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Angular
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ MySQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PHP
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Java
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C++
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C#
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ R
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Kotlin
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Django
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Node.js
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PostgreSQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ TypeScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Git
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bash
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Go
+ 
+
+ Exercise
+ 
+
+ MongoDB
+ 
+
+ Exercise
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+×
+
+Certificates
+
+ Filter field for certifications
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ CSS
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 3
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 4
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 5
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ React
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ jQuery
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Vue
+ 
+
+ Certificate
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ SQL
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ MySQL
+ 
+
+ Certificate
+ 
+
+ PHP
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Java
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C
+ 
+
+ Certificate
+ 
+
+ C++
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C#
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ R
+ 
+
+ Course
+ 
+
+ Django
+ 
+
+ Certificate
+ 
+
+ NodeJS
+ 
+
+ Certificate
+ 
+
+ TypeScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ XML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Cyber Security
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Accessibility
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exam
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+×
+
+All Our Services
+
+Dark mode
+
+
+
+ Services filter input
+ 
+
+×
+
+ W3Schools offers a wide range of services and products for
+ beginners and professionals,
+ 
+
+ helping millions of people everyday to learn and master new
+ skills.
+ 
+
+Free Tutorials
+
+ Enjoy our free tutorials like millions of other internet
+ users since 1999
+ 
+
+References
+
+ Explore our selection of references covering all popular
+ coding languages
+ 
+
+Create a Website
+
+ Create your own website with
+ 
+W3Schools Spaces
+
+ - no setup required
+ 
+
+Exercises
+
+Test your skills with different exercises
+
+Quizzes
+
+Test yourself with multiple choice questions
+
+Get Certified
+
+Document your knowledge
+
+Log in / Sign Up
+
+ Create a free account to track your progress
+ 
+
+Leaderboard
+
+ Earn XP and climb the ranks with different challenges
+ 
+
+Upgrade
+
+ Become a PLUS user and unlock powerful features (ad-free,
+ hosting, support,..)
+ 
+
+Where To Start
+
+ Not sure where you want to start? Follow our guided path
+ 
+
+Code Editor (Try it)
+
+ With our online code editor, you can edit code and view
+ the result in your browser
+ 
+
+Videos
+
+ Learn the basics of HTML in a fun and engaging video
+ tutorial
+ 
+
+Templates
+
+ We have created a bunch of responsive website templates
+ you can use - for free!
+ 
+
+Web Hosting
+
+ Host your own website, and share it to the world with
+ 
+W3Schools Spaces
+
+Create a Server
+
+ Create your own server using Python, PHP, React.js,
+ Node.js, Java, C#, etc.
+ 
+
+How To's
+
+ Large collection of code snippets for HTML, CSS and
+ JavaScript
+ 
+
+CSS Framework
+
+ Build fast and responsive sites using our free
+ 
+W3.CSS
+
+ framework
+ 
+
+Browser Statistics
+
+Read long term trends of browser usage
+
+Typing Speed
+
+Test your typing speed
+
+Color Picker
+
+ Use our color picker to find different RGB, HEX and HSL
+ colors.
+ 
+
+Code Game
+
+ W3Schools Coding Game! Help the lynx collect pine cones
+ 
+
+Newsletter
+
+ Join our newsletter and get access to exclusive content
+ every month
+ 
+
+Emojis Reference
+
+Check out our refererence page with all the emojis supported in HTML
+ 
+😊
+
+UTF-8 Reference
+
+Check out our full UTF-8 Character reference
+
+Community
+
+ Chat, Learn and Connect with Us on Discord
+ 
+
+For Teachers
+
+ Contact us about W3Schools Academy for educational
+ institutions
+ 
+
+For Businesses
+
+ Contact us about W3Schools Academy for your organization
+ 
+
+Contact Us
+
+ About sales:
+ 
+sales@w3schools.com
+
+ About errors:
+ 
+help@w3schools.com
+
+  
+
+ 
+ 
+
+  
+
+  
+
+×
+
+   ❮     
+
+     ❯   
+
+HTML
+
+CSS
+
+JAVASCRIPT
+
+SQL
+
+PYTHON
+
+JAVA
+
+PHP
+
+HOW TO
+
+W3.CSS
+
+C
+
+C++
+
+C#
+
+BOOTSTRAP
+
+REACT
+
+MYSQL
+
+JQUERY
+
+EXCEL
+
+XML
+
+DJANGO
+
+NUMPY
+
+PANDAS
+
+NODEJS
+
+DSA
+
+TYPESCRIPT
+
+ANGULAR
+
+ANGULARJS
+
+GIT
+
+POSTGRESQL
+
+MONGODB
+
+ASP
+
+AI
+
+R
+
+GO
+
+KOTLIN
+
+SWIFT
+
+SASS
+
+VUE
+
+GEN AI
+
+SCIPY
+
+CYBERSECURITY
+
+DATA SCIENCE
+
+INTRO TO PROGRAMMING
+
+BASH
+
+RUST
+
+HTML
+ Tutorial
+
+HTML HOME
+
+HTML Introduction
+
+HTML Editors
+
+HTML Basic
+
+HTML Elements
+
+HTML Attributes
+
+HTML Headings
+
+HTML Paragraphs
+
+HTML Styles
+
+HTML Formatting
+
+HTML Quotations
+
+HTML Comments
+
+HTML Colors
+
+Colors
+
+RGB
+
+HEX
+
+HSL
+
+HTML CSS
+
+HTML Links
+
+Links
+
+Link Colors
+
+Link Bookmarks
+
+HTML Images
+
+Images
+
+Image Map
+
+Background Images
+
+The Picture Element
+
+HTML Favicon
+
+HTML Page Title
+
+HTML Tables
+
+HTML Tables
+
+Table Borders
+
+Table Sizes
+
+Table Headers
+
+Padding & Spacing
+
+Colspan & Rowspan
+
+Table Styling
+
+Table Colgroup
+
+HTML Lists
+
+Lists
+
+Unordered Lists
+
+Ordered Lists
+
+Other Lists
+
+HTML Block & Inline
+
+HTML Div
+
+HTML Classes
+
+HTML Id
+
+HTML Iframes
+
+HTML JavaScript
+
+HTML File Paths
+
+HTML Head
+
+HTML Layout
+
+HTML Responsive
+
+HTML Computercode
+
+HTML Semantics
+
+HTML Style Guide
+
+HTML Entities
+
+HTML Symbols
+
+HTML Emojis
+
+HTML Charsets
+
+HTML URL Encode
+
+HTML vs. XHTML
+
+HTML
+ Forms
+
+HTML Forms
+
+HTML Form Attributes
+
+HTML Form Elements
+
+HTML Input Types
+
+HTML Input Attributes
+
+Input Form Attributes
+
+HTML
+ Graphics
+
+HTML Canvas
+
+HTML SVG
+
+HTML
+ Media
+
+HTML Media
+
+HTML Video
+
+HTML Audio
+
+HTML Plug-ins
+
+HTML YouTube
+
+HTML
+ APIs
+
+HTML Web APIs
+
+HTML Geolocation
+
+HTML Drag and Drop
+
+HTML Web Storage
+
+HTML Web Workers
+
+HTML SSE
+
+HTML
+ Examples
+
+HTML Examples
+
+HTML Editor
+
+HTML Quiz
+
+HTML Exercises
+
+HTML Website
+
+HTML Syllabus
+
+HTML Study Plan
+
+HTML Interview Prep
+
+HTML Bootcamp
+
+HTML Certificate
+
+HTML Summary
+
+HTML Accessibility
+
+HTML
+ References
+
+HTML Tag List
+
+HTML Attributes
+
+HTML Global Attributes
+
+HTML Browser Support
+
+HTML Events
+
+HTML Colors
+
+HTML Canvas
+
+HTML Audio/Video
+
+HTML Doctypes
+
+HTML Character Sets
+
+HTML URL Encode
+
+HTML Lang Codes
+
+HTTP Messages
+
+HTTP Methods
+
+PX to EM Converter
+
+Keyboard Shortcuts
+
+HTML
+ Tutorial
+
+❮ Home
+
+Next ❯
+
+Learn HTML
+
+HTML is the standard markup language for Web pages.
+
+With HTML you can create your own Website.
+
+HTML is easy to learn - You will enjoy it!
+
+HTML Tutorial
+
+Study our HTML Tutorial for free,
+no registration needed.
+
+Learn HTML Now »
+
+OR
+
+HTML Course + Certificate
+
+ Upgrade your learning with our
+ interactive HTML Course 
+ and Get Certified.
+ 
+
+ Upgrade to our HTML Course
+
+🏁
+
+Tip:
+ 
+Sign in
+ to track your progress - it's free.
+
+Learning by Examples
+
+With our "Try it Yourself" editor, you can edit the HTML code and view the 
+result in the browser:
+
+Example
+
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Page Title</title>
+
+</head>
+<body>
+<h1>This is a Heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+
+Try it Yourself »
+
+Click on the "Try it Yourself" button to see how it works.
+
+HTML Examples
+
+This tutorial supplements all explanations with clarifying examples.
+
+See all HTML Examples
+
+HTML Exercises
+
+Many chapters in this tutorial end with an exercise where you can check your level of knowledge.
+
+See all HTML Exercises
+
+HTML Quiz Test
+
+Test your HTML skills with our HTML Quiz!
+
+Start HTML Quiz!
+
+Track Your Progress
+
+Create a free W3Schools account and get access to more features and learning materials:
+
+View your completed tutorials, exercises, and quizzes
+
+Keep an eye on your progress and daily streaks
+
+Set goals and create learning paths
+
+Create your own personal website
+
+Sign Up for Free
+
+Note:
+ This is an optional feature. You can study at W3Schools without creating an account.
+
+HTML References
+
+At W3Schools you will find complete references about HTML elements, 
+attributes, events, color names, entities, character-sets, URL encoding, 
+language codes, HTTP messages, browser support, and more:
+
+HTML Elements
+
+Browser Support
+
+Attributes
+
+Global Attributes
+
+Event Attributes
+
+Color Names
+
+Canvas
+
+Audio/Video DOM
+
+Character Sets
+
+URL Encoding
+
+Language Codes
+
+Country Codes
+
+HTTP Messages
+
+Px to Em Converter
+
+Keyboard Shortcuts
+
+Kickstart your career
+
+Get certified by completing 
+the
+ 
+ course
+
+Get certified
+
+w
+3
+s
+c
+h
+o
+o
+l
+s
+ 
+C
+E
+R
+T
+I
+F
+I
+E
+D
+ 
+ 
+.
+ 
+ 
+2
+0
+2
+5
+
+Video: HTML for Beginners
+
+❮ Home
+
+Next ❯
+
+★
+
++1
+
+ Sign in to track progress
+ 
+
+COLOR PICKER
+
+REMOVE ADS
+
+PLUS
+
+SPACES
+
+GET CERTIFIED
+
+FOR TEACHERS
+
+FOR BUSINESS
+
+CONTACT US
+
+×
+
+Contact Sales
+
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+
+Report Error
+
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+
+Top Tutorials
+
+HTML Tutorial
+
+CSS Tutorial
+
+JavaScript Tutorial
+
+How To Tutorial
+
+SQL Tutorial
+
+Python Tutorial
+
+W3.CSS Tutorial
+
+Bootstrap Tutorial
+
+PHP Tutorial
+
+Java Tutorial
+
+C++ Tutorial
+
+jQuery Tutorial
+
+Top References
+
+HTML Reference
+
+CSS Reference
+
+JavaScript Reference
+
+SQL Reference
+
+Python Reference
+
+W3.CSS Reference
+
+Bootstrap Reference
+
+PHP Reference
+
+HTML Colors
+
+Java Reference
+
+AngularJS Reference
+
+jQuery Reference
+
+Top Examples
+
+HTML Examples
+
+CSS Examples
+
+JavaScript Examples
+
+How To Examples
+
+SQL Examples
+
+Python Examples
+
+W3.CSS Examples
+
+Bootstrap Examples
+
+PHP Examples
+
+Java Examples
+
+XML Examples
+
+jQuery Examples
+
+Get Certified
+
+HTML Certificate
+
+CSS Certificate
+
+JavaScript Certificate
+
+Front End Certificate
+
+SQL Certificate
+
+Python Certificate
+
+PHP Certificate
+
+jQuery Certificate
+
+Java Certificate
+
+C++ Certificate
+
+C# Certificate
+
+XML Certificate
+
+
+
+
+
+
+
+
+
+FORUM
+
+ABOUT
+
+ACADEMY
+
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+
+of all content. While using W3Schools, you agree to have read and accepted our 
+terms of use
+, 
+
+cookie and privacy policy
+.
+
+Copyright 1999-2025
+ by Refsnes Data. All Rights Reserved.
+
+W3Schools is Powered by W3.CSS
+.
+
+---
+
+[URL] https://www.w3schools.com/tags/default.asp
+HTML Reference
+
+ Tutorials
+ 
+
+ References
+ 
+
+ Exercises
+ 
+
+ Certificates
+ 
+
+ Menu
+ 
+
+ Search field
+ 
+
+×
+
+See More
+
+ 
+
+Sign In
+
+★
+
++1
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+
+
+My W3Schools
+
+Tutorials
+
+  
+ 
+
+References
+
+  
+ 
+
+Exercises
+
+  
+ 
+
+Certificates
+
+  
+ 
+
+Spaces
+
+Get Certified
+
+Plus
+
+Academy
+
+All our Services
+
+  
+ 
+
+Logout
+
+  
+
+  
+
+  
+
+  
+
+×
+
+Tutorials
+
+ Tutorials filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+Learn
+
+ HTML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ RWD
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bootstrap
+ 
+
+ Overview
+ 
+
+Learn
+
+ W3.CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Sass
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Colors
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Icons
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SVG
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Canvas
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Graphics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ UTF-8 and Emojis
+ 
+
+ Reference
+ 
+
+Learn
+
+ How To
+ 
+
+ Tutorial
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ JavaScript
+ 
+
+Learn
+
+ JavaScript
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ React
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ jQuery
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Vue
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Angular
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AngularJS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ JSON
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ AJAX
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AppML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ W3.JS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ Backend
+ 
+
+Learn
+
+ Python
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ MySQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PHP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Java
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C++
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C#
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ R
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Kotlin
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Rust
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Go
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Django
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PostgreSQL
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ TypeScript
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ASP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Node.js
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Raspberry Pi
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Swift
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Git
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bash
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ MongoDB
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ XML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+×
+
+References
+
+ References filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML Tags 
+Reference
+
+ CSS 
+Reference
+
+ W3.CSS 
+Reference
+
+ Bootstrap 3 
+Reference
+
+ Bootstrap 4 
+Reference
+
+ Color 
+Names
+
+ Icons 
+Reference
+
+ SVG 
+Reference
+
+ Canvas 
+Reference
+
+ Sass 
+Reference
+
+ UTF-8 Charset 
+Reference
+
+ UTF-8 Emojis 
+Reference
+
+ JavaScript
+ 
+
+ JavaScript 
+Reference
+
+ jQuery 
+Reference
+
+ Vue 
+Reference
+
+ Angular 
+Reference
+
+ JSON 
+Reference
+
+ AppML 
+Reference
+
+ W3.JS 
+Reference
+
+ Backend
+ 
+
+ Python 
+Reference
+
+ SQL 
+Reference
+
+ MySQL 
+Reference
+
+ PHP 
+Reference
+
+ Java 
+Reference
+
+ C 
+Reference
+
+ C++ 
+Reference
+
+ Django 
+Reference
+
+ ASP 
+Reference
+
+ Node.js 
+Reference
+
+ XML 
+Reference
+
+×
+
+Exercises
+
+ Excercises filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ CSS
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 3
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 4
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 5
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ React
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ jQuery
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Vue
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Angular
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ MySQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PHP
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Java
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C++
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C#
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ R
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Kotlin
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Django
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Node.js
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PostgreSQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ TypeScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Git
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bash
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Go
+ 
+
+ Exercise
+ 
+
+ MongoDB
+ 
+
+ Exercise
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+×
+
+Certificates
+
+ Filter field for certifications
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ CSS
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 3
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 4
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 5
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ React
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ jQuery
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Vue
+ 
+
+ Certificate
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ SQL
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ MySQL
+ 
+
+ Certificate
+ 
+
+ PHP
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Java
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C
+ 
+
+ Certificate
+ 
+
+ C++
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C#
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ R
+ 
+
+ Course
+ 
+
+ Django
+ 
+
+ Certificate
+ 
+
+ NodeJS
+ 
+
+ Certificate
+ 
+
+ TypeScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ XML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Cyber Security
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Accessibility
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exam
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+×
+
+All Our Services
+
+Dark mode
+
+
+
+ Services filter input
+ 
+
+×
+
+ W3Schools offers a wide range of services and products for
+ beginners and professionals,
+ 
+
+ helping millions of people everyday to learn and master new
+ skills.
+ 
+
+Free Tutorials
+
+ Enjoy our free tutorials like millions of other internet
+ users since 1999
+ 
+
+References
+
+ Explore our selection of references covering all popular
+ coding languages
+ 
+
+Create a Website
+
+ Create your own website with
+ 
+W3Schools Spaces
+
+ - no setup required
+ 
+
+Exercises
+
+Test your skills with different exercises
+
+Quizzes
+
+Test yourself with multiple choice questions
+
+Get Certified
+
+Document your knowledge
+
+Log in / Sign Up
+
+ Create a free account to track your progress
+ 
+
+Leaderboard
+
+ Earn XP and climb the ranks with different challenges
+ 
+
+Upgrade
+
+ Become a PLUS user and unlock powerful features (ad-free,
+ hosting, support,..)
+ 
+
+Where To Start
+
+ Not sure where you want to start? Follow our guided path
+ 
+
+Code Editor (Try it)
+
+ With our online code editor, you can edit code and view
+ the result in your browser
+ 
+
+Videos
+
+ Learn the basics of HTML in a fun and engaging video
+ tutorial
+ 
+
+Templates
+
+ We have created a bunch of responsive website templates
+ you can use - for free!
+ 
+
+Web Hosting
+
+ Host your own website, and share it to the world with
+ 
+W3Schools Spaces
+
+Create a Server
+
+ Create your own server using Python, PHP, React.js,
+ Node.js, Java, C#, etc.
+ 
+
+How To's
+
+ Large collection of code snippets for HTML, CSS and
+ JavaScript
+ 
+
+CSS Framework
+
+ Build fast and responsive sites using our free
+ 
+W3.CSS
+
+ framework
+ 
+
+Browser Statistics
+
+Read long term trends of browser usage
+
+Typing Speed
+
+Test your typing speed
+
+Color Picker
+
+ Use our color picker to find different RGB, HEX and HSL
+ colors.
+ 
+
+Code Game
+
+ W3Schools Coding Game! Help the lynx collect pine cones
+ 
+
+Newsletter
+
+ Join our newsletter and get access to exclusive content
+ every month
+ 
+
+Emojis Reference
+
+Check out our refererence page with all the emojis supported in HTML
+ 
+😊
+
+UTF-8 Reference
+
+Check out our full UTF-8 Character reference
+
+Community
+
+ Chat, Learn and Connect with Us on Discord
+ 
+
+For Teachers
+
+ Contact us about W3Schools Academy for educational
+ institutions
+ 
+
+For Businesses
+
+ Contact us about W3Schools Academy for your organization
+ 
+
+Contact Us
+
+ About sales:
+ 
+sales@w3schools.com
+
+ About errors:
+ 
+help@w3schools.com
+
+  
+
+ 
+ 
+
+  
+
+  
+
+×
+
+   ❮     
+
+     ❯   
+
+HTML
+
+CSS
+
+JAVASCRIPT
+
+SQL
+
+PYTHON
+
+JAVA
+
+PHP
+
+HOW TO
+
+W3.CSS
+
+C
+
+C++
+
+C#
+
+BOOTSTRAP
+
+REACT
+
+MYSQL
+
+JQUERY
+
+EXCEL
+
+XML
+
+DJANGO
+
+NUMPY
+
+PANDAS
+
+NODEJS
+
+DSA
+
+TYPESCRIPT
+
+ANGULAR
+
+ANGULARJS
+
+GIT
+
+POSTGRESQL
+
+MONGODB
+
+ASP
+
+AI
+
+R
+
+GO
+
+KOTLIN
+
+SWIFT
+
+SASS
+
+VUE
+
+GEN AI
+
+SCIPY
+
+CYBERSECURITY
+
+DATA SCIENCE
+
+INTRO TO PROGRAMMING
+
+BASH
+
+RUST
+
+HTML
+ References
+
+HTML by Alphabet
+
+HTML by Category
+
+HTML Browser Support
+
+HTML Attributes
+
+HTML Global Attributes
+
+HTML Events
+
+HTML Colors
+
+HTML Canvas
+
+HTML Audio/Video
+
+HTML Character Sets
+
+HTML Doctypes
+
+HTML URL Encode
+
+HTML Language Codes
+
+HTML Country Codes
+
+HTTP Messages
+
+HTTP Methods
+
+PX to EM Converter
+
+Keyboard Shortcuts
+
+HTML
+ Tags
+
+<!-->
+
+<!DOCTYPE>
+
+<a>
+
+<abbr>
+
+<acronym>
+
+<address>
+
+<applet>
+
+<area>
+
+<article>
+
+<aside>
+
+<audio>
+
+<b>
+
+<base>
+
+<basefont>
+
+<bdi>
+
+<bdo>
+
+<big>
+
+<blockquote>
+
+<body>
+
+<br>
+
+<button>
+
+<canvas>
+
+<caption>
+
+<center>
+
+<cite>
+
+<code>
+
+<col>
+
+<colgroup>
+
+<data>
+
+<datalist>
+
+<dd>
+
+<del>
+
+<details>
+
+<dfn>
+
+<dialog>
+
+<dir>
+
+<div>
+
+<dl>
+
+<dt>
+
+<em>
+
+<embed>
+
+<fieldset>
+
+<figcaption>
+
+<figure>
+
+<font>
+
+<footer>
+
+<form>
+
+<frame>
+
+<frameset>
+
+<h1> - <h6>
+
+<head>
+
+<header>
+
+<hgroup>
+
+<hr>
+
+<html>
+
+<i>
+
+<iframe>
+
+<img>
+
+<input>
+
+<ins>
+
+<kbd>
+
+<label>
+
+<legend>
+
+<li>
+
+<link>
+
+<main>
+
+<map>
+
+<mark>
+
+<menu>
+
+<meta>
+
+<meter>
+
+<nav>
+
+<noframes>
+
+<noscript>
+
+<object>
+
+<ol>
+
+<optgroup>
+
+<option>
+
+<output>
+
+<p>
+
+<param>
+
+<picture>
+
+<pre>
+
+<progress>
+
+<q>
+
+<rp>
+
+<rt>
+
+<ruby>
+
+<s>
+
+<samp>
+
+<script>
+
+<search>
+
+<section>
+
+<select>
+
+<small>
+
+<source>
+
+<span>
+
+<strike>
+
+<strong>
+
+<style>
+
+<sub>
+
+<summary>
+
+<sup>
+
+<svg>
+
+<table>
+
+<tbody>
+
+<td>
+
+<template>
+
+<textarea>
+
+<tfoot>
+
+<th>
+
+<thead>
+
+<time>
+
+<title>
+
+<tr>
+
+<track>
+
+<tt>
+
+<u>
+
+<ul>
+
+<var>
+
+<video>
+
+<wbr>
+
+HTML 
+Element Reference
+
+❮ Home
+
+Next ❯
+
+HTML Tags Ordered Alphabetically
+
+Tag
+
+Description
+
+<!--...-->
+
+Defines a comment
+
+<!DOCTYPE>
+ 
+
+Defines the document type
+
+<a>
+
+Defines a hyperlink
+
+<abbr>
+
+Defines an abbreviation or an acronym
+
+<acronym>
+
+Not supported in HTML5. Use 
+<abbr>
+ instead.
+Defines an acronym
+
+<address>
+
+Defines contact information for the author/owner of a document
+
+<applet>
+
+Not supported in HTML5. Use 
+<embed>
+ or 
+<object>
+ instead.
+Defines an embedded applet
+
+<area>
+
+Defines an area inside an image map
+
+<article>
+
+Defines an article
+
+<aside>
+
+Defines content aside from the page content
+
+<audio>
+
+Defines embedded sound content
+
+<b>
+
+Defines bold text
+
+<base>
+
+Specifies the base URL/target for all relative URLs in a document
+
+<basefont>
+
+Not supported in HTML5. Use CSS instead.
+Specifies a default color, size, and font for all text in a document
+
+<bdi>
+
+Isolates a part of text that might be formatted in a different direction 
+from other text outside it
+
+<bdo>
+
+Overrides the current text direction
+
+<big>
+
+Not supported in HTML5. Use CSS instead.
+Defines big text
+
+<blockquote>
+
+Defines a section that is quoted from another source
+
+<body>
+
+Defines the document's body
+
+<br>
+
+Defines a single line break
+
+<button>
+
+Defines a clickable button
+
+<canvas>
+
+Used to draw graphics, on the fly, via scripting (usually JavaScript)
+
+<caption>
+
+Defines a table caption
+
+<center>
+
+Not supported in HTML5. Use CSS instead.
+Defines centered text
+
+<cite>
+
+Defines the title of a work
+
+<code>
+
+Defines a piece of computer code
+
+<col>
+
+Specifies column properties for each column within a <colgroup> element 
+
+<colgroup>
+
+Specifies a group of one or more columns in a table for formatting
+
+<data>
+
+Adds a machine-readable 
+translation of a given content
+
+<datalist>
+
+Specifies a list of pre-defined options for input controls
+
+<dd>
+
+Defines a description/value of a term in a description list
+
+<del>
+
+Defines text that has been deleted from a document
+
+<details>
+
+Defines additional details that the user can view or hide
+
+<dfn>
+
+Specifies a term that is going to be defined within the content
+
+<dialog>
+
+Defines a dialog box or window
+
+<dir>
+
+Not supported in HTML5. Use 
+<ul>
+ instead.
+Defines a directory list
+
+<div>
+
+Defines a section in a document
+
+<dl>
+
+Defines a description list
+
+<dt>
+
+Defines a term/name in a description list
+
+<em>
+
+Defines emphasized text 
+
+<embed>
+
+Defines a container for an external application
+
+<fieldset>
+
+Groups related elements in a form
+
+<figcaption>
+
+Defines a caption for a <figure> element
+
+<figure>
+
+Specifies self-contained content
+
+<font>
+
+Not supported in HTML5. Use CSS instead.
+Defines font, color, and size for text
+
+<footer>
+
+Defines a footer for a document or section
+
+<form>
+
+Defines an HTML form for user input
+
+<frame>
+
+Not supported in HTML5.
+Defines a window (a frame) in a frameset
+
+<frameset>
+
+Not supported in HTML5.
+Defines a set of frames
+
+<h1> to <h6>
+
+ Defines HTML headings
+
+<head>
+
+Contains metadata/information for the document
+
+<header>
+
+Defines a header for a document or section
+
+<hgroup>
+
+Defines a header and related content
+
+<hr>
+
+ Defines a thematic change in the content
+
+<html>
+
+Defines the root of an HTML document
+
+<i>
+
+Defines a part of text in an alternate voice or mood
+
+<iframe>
+
+Defines an inline frame
+
+<img>
+
+Defines an image
+
+<input>
+
+Defines an input control
+
+<ins>
+
+Defines a text that has been inserted into a document
+
+<kbd>
+
+Defines keyboard input
+
+<label>
+
+Defines a label for an <input> element
+
+<legend>
+
+Defines a caption for a <fieldset> element
+
+<li>
+
+Defines a list item
+
+<link>
+
+Defines the relationship between a document and an external resource (most 
+used to link to style sheets)
+
+<main>
+
+Specifies the main content of a document
+
+<map>
+
+Defines an image map
+
+<mark>
+
+Defines marked/highlighted text
+
+<menu>
+
+Defines an unordered list
+
+<meta>
+
+Defines metadata about an HTML document
+
+<meter>
+
+Defines a scalar measurement within a known range (a gauge)
+
+<nav>
+
+Defines navigation links
+
+<noframes>
+
+Not supported in HTML5.
+Defines an alternate content for users that do not support frames
+
+<noscript>
+
+Defines an alternate content for users that do not support 
+client-side scripts
+
+<object>
+
+Defines a container for an external application
+
+<ol>
+
+Defines an ordered list
+
+<optgroup>
+
+Defines a group of related options in a drop-down list
+
+<option>
+
+Defines an option in a drop-down list
+
+<output>
+
+Defines the result of a calculation
+
+<p>
+
+Defines a paragraph
+
+<param>
+
+Defines a parameter for an object
+
+<picture>
+
+Defines a container for multiple image resources
+
+<pre>
+
+Defines preformatted text
+
+<progress>
+
+Represents the progress of a task
+
+<q>
+
+Defines a short quotation
+
+<rp>
+
+Defines what to show in browsers that do not support ruby annotations
+
+<rt>
+
+Defines an explanation/pronunciation of characters (for East Asian 
+typography)
+
+<ruby>
+
+Defines a ruby annotation (for East Asian typography)
+
+<s>
+
+Defines text that is no longer correct
+
+<samp>
+
+Defines sample output from a computer program
+
+<script>
+
+Defines a client-side script
+
+<search>
+
+Defines a search section
+
+<section>
+
+Defines a section in a document
+
+<select>
+
+Defines a drop-down list
+
+<small>
+
+Defines smaller text
+
+<source>
+
+Defines multiple media resources for media elements (<video> and <audio>)
+
+<span>
+
+Defines a section in a document
+
+<strike>
+
+Not supported in HTML5. Use 
+<del>
+ or 
+<s>
+ instead.
+Defines strikethrough text
+
+<strong>
+
+Defines important text
+
+<style>
+
+Defines style information for a document
+
+<sub>
+
+Defines subscripted text
+
+<summary>
+
+Defines a visible heading for a <details> element
+
+<sup>
+
+Defines superscripted text
+
+<svg>
+
+Defines a container for SVG graphics
+
+<table>
+
+Defines a table
+
+<tbody>
+
+Groups the body content in a table
+
+<td>
+
+Defines a cell in a table
+
+<template>
+
+Defines a container for content that should be hidden when the page loads
+
+<textarea>
+
+Defines a multiline input control (text area)
+
+<tfoot>
+
+Groups the footer content in a table
+
+<th>
+
+Defines a header cell in a table
+
+<thead>
+
+Groups the header content in a table
+
+<time>
+
+Defines a specific time (or datetime)
+
+<title>
+
+Defines a title for the document
+
+<tr>
+
+Defines a row in a table
+
+<track>
+
+Defines text tracks for media elements (<video> and <audio>)
+
+<tt>
+
+Not supported in HTML5. Use CSS instead.
+Defines teletype text
+
+<u>
+
+Defines some text that is unarticulated and styled differently from normal 
+text
+
+<ul>
+
+Defines an unordered list
+
+<var>
+
+Defines a variable
+
+<video>
+
+Defines embedded video content
+
+<wbr>
+
+Defines a possible line-break
+
+❮ Home
+
+Next ❯
+
+★
+
++1
+
+ Sign in to track progress
+ 
+
+COLOR PICKER
+
+REMOVE ADS
+
+PLUS
+
+SPACES
+
+GET CERTIFIED
+
+FOR TEACHERS
+
+FOR BUSINESS
+
+CONTACT US
+
+×
+
+Contact Sales
+
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+
+Report Error
+
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+
+Top Tutorials
+
+HTML Tutorial
+
+CSS Tutorial
+
+JavaScript Tutorial
+
+How To Tutorial
+
+SQL Tutorial
+
+Python Tutorial
+
+W3.CSS Tutorial
+
+Bootstrap Tutorial
+
+PHP Tutorial
+
+Java Tutorial
+
+C++ Tutorial
+
+jQuery Tutorial
+
+Top References
+
+HTML Reference
+
+CSS Reference
+
+JavaScript Reference
+
+SQL Reference
+
+Python Reference
+
+W3.CSS Reference
+
+Bootstrap Reference
+
+PHP Reference
+
+HTML Colors
+
+Java Reference
+
+AngularJS Reference
+
+jQuery Reference
+
+Top Examples
+
+HTML Examples
+
+CSS Examples
+
+JavaScript Examples
+
+How To Examples
+
+SQL Examples
+
+Python Examples
+
+W3.CSS Examples
+
+Bootstrap Examples
+
+PHP Examples
+
+Java Examples
+
+XML Examples
+
+jQuery Examples
+
+Get Certified
+
+HTML Certificate
+
+CSS Certificate
+
+JavaScript Certificate
+
+Front End Certificate
+
+SQL Certificate
+
+Python Certificate
+
+PHP Certificate
+
+jQuery Certificate
+
+Java Certificate
+
+C++ Certificate
+
+C# Certificate
+
+XML Certificate
+
+
+
+
+
+
+
+
+
+FORUM
+
+ABOUT
+
+ACADEMY
+
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+
+of all content. While using W3Schools, you agree to have read and accepted our 
+terms of use
+, 
+
+cookie and privacy policy
+.
+
+Copyright 1999-2025
+ by Refsnes Data. All Rights Reserved.
+
+W3Schools is Powered by W3.CSS
+.
+
+---
+
+[URL] https://www.w3schools.com/css/default.asp
+CSS Tutorial
+
+ Tutorials
+ 
+
+ References
+ 
+
+ Exercises
+ 
+
+ Certificates
+ 
+
+ Menu
+ 
+
+ Search field
+ 
+
+×
+
+See More
+
+ 
+
+Sign In
+
+★
+
++1
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+ Get Certified
+ 
+
+ Upgrade
+ 
+
+ For Teachers
+ 
+
+ Spaces
+ 
+
+
+
+My W3Schools
+
+Tutorials
+
+  
+ 
+
+References
+
+  
+ 
+
+Exercises
+
+  
+ 
+
+Certificates
+
+  
+ 
+
+Spaces
+
+Get Certified
+
+Plus
+
+Academy
+
+All our Services
+
+  
+ 
+
+Logout
+
+  
+
+  
+
+  
+
+  
+
+×
+
+Tutorials
+
+ Tutorials filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+Learn
+
+ HTML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ RWD
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bootstrap
+ 
+
+ Overview
+ 
+
+Learn
+
+ W3.CSS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Sass
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Colors
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Icons
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SVG
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Canvas
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Graphics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ UTF-8 and Emojis
+ 
+
+ Reference
+ 
+
+Learn
+
+ How To
+ 
+
+ Tutorial
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ JavaScript
+ 
+
+Learn
+
+ JavaScript
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ React
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ jQuery
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Vue
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Angular
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AngularJS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ JSON
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ AJAX
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ AppML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ W3.JS
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+ Backend
+ 
+
+Learn
+
+ Python
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ SQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ MySQL
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PHP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Java
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C++
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ C#
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ R
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Kotlin
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Rust
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Go
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Django
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ PostgreSQL
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ TypeScript
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ASP
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Node.js
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+Learn
+
+ Raspberry Pi
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Swift
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Git
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Bash
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ MongoDB
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ XML
+ 
+
+ Tutorial
+ 
+
+ Reference
+ 
+
+ Data Analytics
+ 
+
+Learn
+
+ AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Generative AI
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-3.5
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ ChatGPT-4
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Bard
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Machine Learning
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ DSA
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Data Science
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ NumPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Pandas
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ SciPy
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Matplotlib
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Statistics
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Excel
+ 
+
+ Tutorial
+ 
+
+Learn
+
+ Google Sheets
+ 
+
+ Tutorial
+ 
+
+ Web Building
+ 
+
+ Create a Website
+ 
+
+ HOT!
+ 
+
+ Create a Server
+ 
+NEW
+
+ Where To Start
+ 
+
+ Web Templates
+ 
+
+ Web Statistics
+ 
+
+ Web Certificates
+ 
+
+ Web Development
+ 
+
+ Introduction to Programming
+ 
+
+ Code Editor
+ 
+
+ Test Your Typing Speed
+ 
+
+ Play a Code Game
+ 
+
+ Cyber Security
+ 
+
+ Accessibility
+ 
+
+ Join our Newsletter
+ 
+
+×
+
+References
+
+ References filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML Tags 
+Reference
+
+ CSS 
+Reference
+
+ W3.CSS 
+Reference
+
+ Bootstrap 3 
+Reference
+
+ Bootstrap 4 
+Reference
+
+ Color 
+Names
+
+ Icons 
+Reference
+
+ SVG 
+Reference
+
+ Canvas 
+Reference
+
+ Sass 
+Reference
+
+ UTF-8 Charset 
+Reference
+
+ UTF-8 Emojis 
+Reference
+
+ JavaScript
+ 
+
+ JavaScript 
+Reference
+
+ jQuery 
+Reference
+
+ Vue 
+Reference
+
+ Angular 
+Reference
+
+ JSON 
+Reference
+
+ AppML 
+Reference
+
+ W3.JS 
+Reference
+
+ Backend
+ 
+
+ Python 
+Reference
+
+ SQL 
+Reference
+
+ MySQL 
+Reference
+
+ PHP 
+Reference
+
+ Java 
+Reference
+
+ C 
+Reference
+
+ C++ 
+Reference
+
+ Django 
+Reference
+
+ ASP 
+Reference
+
+ Node.js 
+Reference
+
+ XML 
+Reference
+
+×
+
+Exercises
+
+ Excercises filter input
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ CSS
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 3
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 4
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bootstrap 5
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ React
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ jQuery
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Vue
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Angular
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ MySQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PHP
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Java
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C++
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ C#
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ R
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Kotlin
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Django
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Node.js
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ PostgreSQL
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ TypeScript
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Git
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Bash
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Go
+ 
+
+ Exercise
+ 
+
+ MongoDB
+ 
+
+ Exercise
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ NumPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Pandas
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ SciPy
+ 
+
+ Exercise
+ 
+
+ Quiz
+ 
+
+ Excel
+ 
+
+ Exercise
+ 
+
+ What is an Exercise?
+ 
+
+ What is a Quiz?
+ 
+
+×
+
+Certificates
+
+ Filter field for certifications
+ 
+
+×
+
+ HTML and CSS
+ 
+
+ HTML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ CSS
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 3
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 4
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Bootstrap 5
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Certificate
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ JavaScript
+ 
+
+ JavaScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ React
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ jQuery
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Vue
+ 
+
+ Certificate
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Programs
+ 
+
+ Full Access
+ 
+
+ Best Value!
+ 
+
+ Front End
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Dev.
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web App
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Web Design
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Backend
+ 
+
+ Python
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ SQL
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ MySQL
+ 
+
+ Certificate
+ 
+
+ PHP
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Java
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C
+ 
+
+ Certificate
+ 
+
+ C++
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ C#
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ R
+ 
+
+ Course
+ 
+
+ Django
+ 
+
+ Certificate
+ 
+
+ NodeJS
+ 
+
+ Certificate
+ 
+
+ TypeScript
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ XML
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Cyber Security
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Accessibility
+ 
+
+ Certificate
+ 
+
+ Course
+ 
+
+ Data Analytics
+ 
+
+ DSA
+ 
+
+ Exam
+ 
+
+ Data Analytics
+ 
+
+ Course
+ 
+
+ NumPy
+ 
+
+ Course
+ 
+
+ Pandas
+ 
+
+ Course
+ 
+
+ Excel
+ 
+
+ Certificate
+ 
+
+ Social Media
+ 
+
+ Course
+ 
+
+ What is a Certificate?
+ 
+
+×
+
+All Our Services
+
+Dark mode
+
+
+
+ Services filter input
+ 
+
+×
+
+ W3Schools offers a wide range of services and products for
+ beginners and professionals,
+ 
+
+ helping millions of people everyday to learn and master new
+ skills.
+ 
+
+Free Tutorials
+
+ Enjoy our free tutorials like millions of other internet
+ users since 1999
+ 
+
+References
+
+ Explore our selection of references covering all popular
+ coding languages
+ 
+
+Create a Website
+
+ Create your own website with
+ 
+W3Schools Spaces
+
+ - no setup required
+ 
+
+Exercises
+
+Test your skills with different exercises
+
+Quizzes
+
+Test yourself with multiple choice questions
+
+Get Certified
+
+Document your knowledge
+
+Log in / Sign Up
+
+ Create a free account to track your progress
+ 
+
+Leaderboard
+
+ Earn XP and climb the ranks with different challenges
+ 
+
+Upgrade
+
+ Become a PLUS user and unlock powerful features (ad-free,
+ hosting, support,..)
+ 
+
+Where To Start
+
+ Not sure where you want to start? Follow our guided path
+ 
+
+Code Editor (Try it)
+
+ With our online code editor, you can edit code and view
+ the result in your browser
+ 
+
+Videos
+
+ Learn the basics of HTML in a fun and engaging video
+ tutorial
+ 
+
+Templates
+
+ We have created a bunch of responsive website templates
+ you can use - for free!
+ 
+
+Web Hosting
+
+ Host your own website, and share it to the world with
+ 
+W3Schools Spaces
+
+Create a Server
+
+ Create your own server using Python, PHP, React.js,
+ Node.js, Java, C#, etc.
+ 
+
+How To's
+
+ Large collection of code snippets for HTML, CSS and
+ JavaScript
+ 
+
+CSS Framework
+
+ Build fast and responsive sites using our free
+ 
+W3.CSS
+
+ framework
+ 
+
+Browser Statistics
+
+Read long term trends of browser usage
+
+Typing Speed
+
+Test your typing speed
+
+Color Picker
+
+ Use our color picker to find different RGB, HEX and HSL
+ colors.
+ 
+
+Code Game
+
+ W3Schools Coding Game! Help the lynx collect pine cones
+ 
+
+Newsletter
+
+ Join our newsletter and get access to exclusive content
+ every month
+ 
+
+Emojis Reference
+
+Check out our refererence page with all the emojis supported in HTML
+ 
+😊
+
+UTF-8 Reference
+
+Check out our full UTF-8 Character reference
+
+Community
+
+ Chat, Learn and Connect with Us on Discord
+ 
+
+For Teachers
+
+ Contact us about W3Schools Academy for educational
+ institutions
+ 
+
+For Businesses
+
+ Contact us about W3Schools Academy for your organization
+ 
+
+Contact Us
+
+ About sales:
+ 
+sales@w3schools.com
+
+ About errors:
+ 
+help@w3schools.com
+
+  
+
+ 
+ 
+
+  
+
+  
+
+×
+
+   ❮     
+
+     ❯   
+
+HTML
+
+CSS
+
+JAVASCRIPT
+
+SQL
+
+PYTHON
+
+JAVA
+
+PHP
+
+HOW TO
+
+W3.CSS
+
+C
+
+C++
+
+C#
+
+BOOTSTRAP
+
+REACT
+
+MYSQL
+
+JQUERY
+
+EXCEL
+
+XML
+
+DJANGO
+
+NUMPY
+
+PANDAS
+
+NODEJS
+
+DSA
+
+TYPESCRIPT
+
+ANGULAR
+
+ANGULARJS
+
+GIT
+
+POSTGRESQL
+
+MONGODB
+
+ASP
+
+AI
+
+R
+
+GO
+
+KOTLIN
+
+SWIFT
+
+SASS
+
+VUE
+
+GEN AI
+
+SCIPY
+
+CYBERSECURITY
+
+DATA SCIENCE
+
+INTRO TO PROGRAMMING
+
+BASH
+
+RUST
+
+CSS
+ Tutorial
+
+CSS HOME
+
+CSS Introduction
+
+CSS Syntax
+
+CSS Selectors
+
+CSS How To
+
+CSS Comments
+
+CSS Errors
+
+CSS Colors
+
+Colors
+
+RGB
+
+HEX
+
+HSL
+
+CSS Backgrounds
+
+Background Color
+
+Background Image
+
+Background Repeat
+
+Background Attachment
+
+Background Shorthand
+
+CSS Borders
+
+Borders
+
+Border Width
+
+Border Color
+
+Border Sides
+
+Border Shorthand
+
+Rounded Borders
+
+CSS Margins
+
+Margins
+
+Margin Collapse
+
+CSS Padding
+
+CSS Height/Width
+
+CSS Box Model
+
+CSS Outline
+
+Outline
+
+Outline Width
+
+Outline Color
+
+Outline Shorthand
+
+Outline Offset
+
+CSS Text
+
+Text Color
+
+Text Alignment
+
+Text Decoration
+
+Text Transformation
+
+Text Spacing
+
+Text Shadow
+
+CSS Fonts
+
+Font Family
+
+Font Web Safe
+
+Font Fallbacks
+
+Font Style
+
+Font Size
+
+Font Google
+
+Font Pairings
+
+Font Shorthand
+
+CSS Icons
+
+CSS Links
+
+CSS Lists
+
+CSS Tables
+
+Table Borders
+
+Table Size
+
+Table Alignment
+
+Table Styling
+
+Table Responsive
+
+CSS Display
+
+CSS Max-width
+
+CSS Position
+
+CSS Z-index
+
+CSS Overflow
+
+CSS Float
+
+Float
+
+Clear
+
+Float Examples
+
+CSS Inline-block
+
+CSS Align
+
+CSS Combinators
+
+CSS Pseudo-classes
+
+CSS Pseudo-elements
+
+CSS Opacity
+
+CSS Navigation Bars
+
+Navbar Intro
+
+Vertical Navbar
+
+Horizontal Navbar
+
+CSS Dropdowns
+
+CSS Image Gallery
+
+CSS Image Sprites
+
+CSS Attr Selectors
+
+CSS Forms
+
+CSS Counters
+
+CSS Units
+
+CSS Inheritance
+
+CSS Specificity
+
+CSS !important
+
+CSS Math Functions
+
+CSS Optimization
+
+CSS Accessibility
+
+CSS Website Layout
+
+CSS Advanced
+
+CSS Rounded Corners
+
+CSS Border Images
+
+CSS Backgrounds
+
+Multiple Backgrounds
+
+Background Size
+
+Background Origin
+
+Background Clip
+
+CSS Colors
+
+CSS Color Keywords
+
+CSS Gradients
+
+Linear Gradients
+
+Radial Gradients
+
+Conic Gradients
+
+CSS Shadows
+
+Shadow Effects
+
+Box Shadow
+
+CSS Text Effects
+
+CSS Custom Fonts
+
+CSS 2D Transforms
+
+CSS 3D Transforms
+
+CSS Transitions
+
+CSS Animations
+
+CSS Tooltips
+
+CSS Image Styling
+
+CSS Image Modal
+
+CSS Image Centering
+
+CSS Image Filters
+
+CSS Image Shapes
+
+CSS object-fit
+
+CSS object-position
+
+CSS Masking
+
+Masking - PNG
+
+Masking - Gradients
+
+Masking - SVG
+
+CSS Buttons
+
+CSS Pagination
+
+CSS Multiple Columns
+
+CSS User Interface
+
+CSS Variables
+
+The var() Function
+
+Overriding Variables
+
+Variables and JavaScript
+
+Variables in MQ
+
+CSS @property
+
+CSS Box Sizing
+
+CSS Media Queries
+
+CSS MQ Examples
+
+CSS
+ Flexbox
+
+Flexbox Intro
+
+Flex Container
+
+Flex Items
+
+Flex Responsive
+
+CSS
+ Grid
+
+Grid Intro
+
+Grid Container
+
+Grid Container
+
+Grid Tracks
+
+Grid Gaps
+
+Grid Align
+
+Grid Items
+
+Grid Item Span
+
+Grid Item Named
+
+Grid Item Align
+
+Grid Item Order
+
+Grid 12-column Layout
+
+CSS @supports
+
+CSS
+ Responsive
+
+RWD Intro
+
+RWD Viewport
+
+RWD Grid View
+
+RWD Media Queries
+
+RWD Images
+
+RWD Videos
+
+RWD Frameworks
+
+RWD Templates
+
+CSS
+ SASS
+
+SASS Tutorial
+
+CSS
+ Examples
+
+CSS Templates
+
+CSS Examples
+
+CSS Editor
+
+CSS Snippets
+
+CSS Quiz
+
+CSS Exercises
+
+CSS Website
+
+CSS Syllabus
+
+CSS Study Plan
+
+CSS Interview Prep
+
+CSS Bootcamp
+
+CSS Certificate
+
+CSS
+ References
+
+CSS Reference
+
+CSS Selectors
+
+CSS Combinators
+
+CSS Pseudo-classes
+
+CSS Pseudo-elements
+
+CSS At-rules
+
+CSS Functions
+
+CSS Reference Aural
+
+CSS Web Safe Fonts
+
+CSS Animatable
+
+CSS Units
+
+CSS PX-EM Converter
+
+CSS Colors
+
+CSS Color Values
+
+CSS Default Values
+
+CSS Browser Support
+
+CSS 
+Tutorial
+
+❮ Home
+
+Next ❯
+
+Learn CSS
+
+CSS is the language we use to style an HTML document.
+
+CSS describes how HTML elements should be displayed.
+
+This tutorial will teach you CSS from basic to advanced.
+
+Start learning CSS now »
+
+🏁
+
+Tip:
+ 
+Sign in
+ to track your progress - it's free.
+
+Examples in Each Chapter
+
+This CSS tutorial contains over 700 CSS examples.
+
+With our online editor, you can edit the CSS, and click on a button to view the result.
+
+CSS Example
+
+body
+{
+  background-color: lightblue;
+}
+
+h1
+{
+
+  color: white;
+
+  text-align: center;
+
+}
+
+p
+{
+
+  
+font-family: verdana;
+
+  font-size: 20px;
+
+}
+
+Try it Yourself »
+
+Click on the "Try it Yourself" button to see how it works.
+
+CSS Examples
+
+Learn from over 700 examples! With our editor, you can edit the CSS, and click on a
+button to view the result.
+
+Go to CSS Examples!
+
+Use the Menu
+
+We recommend reading this tutorial, in the sequence listed in the menu.
+
+If you have a large screen, the menu will always be present on the left.
+
+If you have a small screen, open the menu by clicking the top menu sign 
+☰
+.
+
+CSS Templates
+
+We have created some responsive W3.CSS templates for you to use.
+
+You are free to modify, save, share, and use them in all your projects.
+
+Free CSS Templates!
+
+CSS Exercises
+
+Many chapters in this tutorial end with an exercise where you can check your level of knowledge.
+
+See all CSS Exercises
+
+CSS Quiz
+
+Test your CSS skills with a quiz.
+
+Start CSS Quiz!
+
+Track Your Progress
+
+Create a free W3Schools account and get access to more features and learning materials:
+
+View your completed tutorials, exercises, and quizzes
+
+Keep an eye on your progress and daily streaks
+
+Set goals and create learning paths
+
+Create your own personal website
+
+Sign Up for Free
+
+Note:
+ This is an optional feature. You can study at W3Schools without creating an account.
+
+CSS References
+
+At W3Schools you will find complete CSS references of all properties and selectors with syntax, examples, browser support, and more.
+
+CSS Properties
+
+CSS Browser Support
+
+CSS Selectors
+
+CSS Combinators
+
+CSS Pseudo-classes
+
+CSS Pseudo-elements
+
+CSS At-rules
+
+CSS Functions
+
+CSS Animatable
+
+CSS Web Safe Fonts
+
+CSS Units
+
+Px to Em Conversion
+
+CSS Colors
+
+CSS Default Values
+
+CSS Entities
+
+CSS Aural
+
+Kickstart your career
+
+Get certified by completing 
+the
+ 
+ course
+
+Get certified
+
+w
+3
+s
+c
+h
+o
+o
+l
+s
+ 
+C
+E
+R
+T
+I
+F
+I
+E
+D
+ 
+ 
+.
+ 
+ 
+2
+0
+2
+5
+
+❮ Home
+
+Next ❯
+
+★
+
++1
+
+ Sign in to track progress
+ 
+
+COLOR PICKER
+
+REMOVE ADS
+
+PLUS
+
+SPACES
+
+GET CERTIFIED
+
+FOR TEACHERS
+
+FOR BUSINESS
+
+CONTACT US
+
+×
+
+Contact Sales
+
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+
+Report Error
+
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+
+Top Tutorials
+
+HTML Tutorial
+
+CSS Tutorial
+
+JavaScript Tutorial
+
+How To Tutorial
+
+SQL Tutorial
+
+Python Tutorial
+
+W3.CSS Tutorial
+
+Bootstrap Tutorial
+
+PHP Tutorial
+
+Java Tutorial
+
+C++ Tutorial
+
+jQuery Tutorial
+
+Top References
+
+HTML Reference
+
+CSS Reference
+
+JavaScript Reference
+
+SQL Reference
+
+Python Reference
+
+W3.CSS Reference
+
+Bootstrap Reference
+
+PHP Reference
+
+HTML Colors
+
+Java Reference
+
+AngularJS Reference
+
+jQuery Reference
+
+Top Examples
+
+HTML Examples
+
+CSS Examples
+
+JavaScript Examples
+
+How To Examples
+
+SQL Examples
+
+Python Examples
+
+W3.CSS Examples
+
+Bootstrap Examples
+
+PHP Examples
+
+Java Examples
+
+XML Examples
+
+jQuery Examples
+
+Get Certified
+
+HTML Certificate
+
+CSS Certificate
+
+JavaScript Certificate
+
+Front End Certificate
+
+SQL Certificate
+
+Python Certificate
+
+PHP Certificate
+
+jQuery Certificate
+
+Java Certificate
+
+C++ Certificate
+
+C# Certificate
+
+XML Certificate
+
+
+
+
+
+
+
+
+
+FORUM
+
+ABOUT
+
+ACADEMY
+
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+
+of all content. While using W3Schools, you agree to have read and accepted our 
+terms of use
+, 
+
+cookie and privacy policy
+.
+
+Copyright 1999-2025
+ by Refsnes Data. All Rights Reserved.
+
+W3Schools is Powered by W3.CSS
+.

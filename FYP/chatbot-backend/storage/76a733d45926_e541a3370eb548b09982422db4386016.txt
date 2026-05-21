@@ -1,0 +1,499 @@
+[URL] https://cdn.cs50.net/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+
+2d
+/
+
+2007
+/
+
+2008
+/
+
+2009
+/
+
+2010
+/
+
+2011
+/
+
+2012
+/
+
+2013
+/
+
+2014
+/
+
+2015
+/
+
+2016
+/
+
+2017
+/
+
+2018
+/
+
+2019
+/
+
+2020
+/
+
+2021
+/
+
+2022
+/
+
+2023
+/
+
+2024
+/
+
+2025
+/
+
+ai
+/
+
+ap
+/
+
+appletv
+/
+
+atv
+/
+
+business
+/
+
+cscie1a
+/
+
+cscie1b
+/
+
+cscip14300
+/
+
+cybersecurity
+/
+
+demos.zip
+
+download
+
+ 1.2 KB
+ 
+
+ 2020-06-30 14:46:52+00:00
+ 
+
+fundamentals
+/
+
+games
+/
+
+guide
+/
+
+hbs
+/
+
+hls
+/
+
+index.png
+
+download
+
+ 148.5 KB
+ 
+
+ 2014-01-11 01:25:11+00:00
+ 
+
+index.xml
+
+download
+
+ 7.1 KB
+ 
+
+ 2019-01-01 03:21:09+00:00
+ 
+
+law
+/
+
+media
+/
+
+mobile
+/
+
+pdss
+/
+
+podcast
+/
+
+python
+/
+
+r
+/
+
+robots.txt
+
+download
+
+highlight
+
+view
+
+ 26 B
+ 
+
+ 2024-09-01 22:23:48+00:00
+ 
+
+rokutv
+/
+
+scratch
+/
+
+sql
+/
+
+test-object
+
+download
+
+ 4 B
+ 
+
+ 2025-10-09 18:51:40+00:00
+ 
+
+web
+/
+
+---
+
+[URL] https://cdn.cs50.net/2d/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+2d
+/
+
+..
+/
+
+2025
+/
+
+2026
+/
+
+---
+
+[URL] https://cdn.cs50.net/2007/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+2007
+/
+
+..
+/
+
+fall
+/
+
+index.png
+
+download
+
+ 77.4 KB
+ 
+
+ 2013-07-21 00:36:12+00:00
+
+---
+
+[URL] https://cdn.cs50.net/2008/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+2008
+/
+
+..
+/
+
+fall
+/
+
+index.png
+
+download
+
+ 75.8 KB
+ 
+
+ 2013-07-21 00:36:13+00:00
+
+---
+
+[URL] https://cdn.cs50.net/2009/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+2009
+/
+
+..
+/
+
+fall
+/
+
+index.png
+
+download
+
+ 66.4 KB
+ 
+
+ 2013-07-21 00:40:46+00:00
+
+---
+
+[URL] https://cdn.cs50.net/2010/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+2010
+/
+
+..
+/
+
+fall
+/
+
+index.png
+
+download
+
+ 93.8 KB
+ 
+
+ 2014-01-17 06:27:41+00:00
+
+---
+
+[URL] https://cdn.cs50.net/2011/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+2011
+/
+
+..
+/
+
+fall
+/
+
+index.png
+
+download
+
+ 90.8 KB
+ 
+
+ 2014-01-17 06:28:40+00:00
+
+---
+
+[URL] https://cdn.cs50.net/2012/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+2012
+/
+
+..
+/
+
+fall
+/
+
+---
+
+[URL] https://cdn.cs50.net/2013/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+2013
+/
+
+..
+/
+
+fall
+/
+
+---
+
+[URL] https://cdn.cs50.net/2014/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+2014
+/
+
+..
+/
+
+fall
+/
+
+live
+/
+
+projects
+/
+
+segments
+/
+
+spring
+/
+
+x
+/
+
+---
+
+[URL] https://cdn.cs50.net/2015/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+2015
+/
+
+..
+/
+
+ap
+/
+
+fall
+/
+
+live
+/
+
+live_highlights_2014
+/
+
+mba
+/
+
+segments
+/
+
+spring
+/
+
+summer
+/
+
+video_projects
+/
+
+x
+/
+
+---
+
+[URL] https://cdn.cs50.net/2016/
+CS50 CDN
+
+CS50 CDN
+
+cdn.cs50.net
+/
+2016
+/
+
+..
+/
+
+ap
+/
+
+fall
+/
+
+mba
+/
+
+spring
+/
+
+summer
+/
+
+x
+/
